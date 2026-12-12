@@ -1,0 +1,583 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Base1",
+      "type": "base",
+      "bodies": [
+        {
+          "name": "4309.010.039",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 10293,
+            "data": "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"
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 1",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 6805,
+            "data": "eJy9WN9rHEUcn7293CXbpG0uSZNeY3qJ0abXRNKmFMHQ25IIPggVEnzx6UjTWAh3ITGFFrF9EcSC9FErSP+B4qvQw11Q6YMNiIpSffBNUXywgg9FUHdv5zOzO7Pf3ewRM+THzsx3vvP5fubz/e7cWRc3VhuVhQtLCxcWX6wsNzea6821a5VXz05XplZOVoLZ+tZK/dKq9XJzpf7GlWZjq3LaMlhs+8MhxmvZxhlb2N68unrm0lZl7oxljMwsLv893mNTTmDgphgctd8d/Pf65IkfayrcHLWSGHfm2m3AhmeXWijAz7ZXfKNtbaRtne7h6/G5G28+mrCD7ifzqieFwBiDqAcZJp52y89NjCv89IB5h4rO3Xnot5JNGihnl8qP7iHo3m4pQTgKP6kGcgJPmfkJoh2x008fR6PwI08/VYG79ECmj5OWgI6aX466Reb8EvzsVe4ngI8XvzRo1yKv6p1D2Su57/xy9clvP3zWuvOB3wz78xduXP7o7s/Og/fMT+/+9X7ru6BfI+LO29ReQM0SmyQWeaZtBGSEAy1JeLsZ/a/Ol/ZvIwOhffXtWxsPZr7gSZl373Fu73Ouf+fcU1y7e4UsjWuXxW+U+VCDlp3rDjcq2wbS7fzUkw/HX/sSXNs7nNtHAdfzOx3qOjPXAJSV6w7lVt6/jXgNKbtvDxkD/9x7iBri/sS5fcy5vt+hrjOrQHkXlWxUN76RTTlAKDZCSVlQe6W5fm2t2ZhbrMxa/PliY3nzSr2xtr3OL5ez1tL25uX6ildxn7dM1cf/VW162y+JX2vE+3jvhN3pG8FhiU2PyIw3TJXNrjdCOXw8nUydm+xo99RREdnEBpkjQiIMcTHs01mVbUrmbrKD7MXnNI9Myzlreen1+oaXc2fPWcWXPm7d+fP76+eDVfptx//QYng/VWHJteAq72ppWYCl0R6Itlv8Zm/6Ez7pBcqi7c8feI5PGDP8IboDTg53P1zxcj7TBjGZFzNYnsuHOqo5j42xGQ2LyiAq6rzGYAS1qeyEW3WuKwa1mCwwmRrqpAxJSkxlsBrLYJ5FGzznikz/zComu5mepphMwAIIBkBVu0DuNExPwUaMnMTDFFblmQhBbhHI7QRsqLNpyZwj1K3dRONPsYvvFP0s5EXd4/2xvN9CnrAQfDyD7iRQR3YoMBbDsCeFAz4sYjIvZgAw1xvqqOZC3ZPJWIoUlr4ELLmDjNJJGGhEJ0aYFzxInTwN0wnYiJFxGEt5SGBcHhXYKPKQd5vk1O1mRKSHvA55Xoe9TpGkAcuKKg1j6I5pqKmLfDzqHr7+lirVfu9PyUdeICyEVAWWUWCJ7GAxIvSBBF5k6KIQDzL96qRJdVTDAnkYT2HRMdiU8YCRkDwkMC6Po7DR5HE7kMc8XT24pXbfjz+SA7FBeqV1yOt0U5NHGCUkv+5iWURI/r9hdI8gvgiWXsWTOLzhEBZtciS0k/4+IrEAgjGscc1F7SqiduMZ7GPRJm4X/iH6p17oJix0LAOxvBxUohO3i2MxvMjbBWZE/R0NdcjbxYCGRYh6CFODiKSEkX48YCSkbhk+V/fh2CgP8VF8rYqvD00/l/y0L5iEhf5e1+s1ODRQnQWrBt7rRsx73VSx98ViR0QckcsROuZxFtT6QpGw0HNjTMMO3pngXWQt6ozI4xD2oord0jyXtZFTup+c6kccaFFb3q+NTOgOuxSH4gojboFVE5p7FlPHsWYEDxCMqBsM7xdRz8UVt5rDbRDRVNsD/u9/lLak/A=="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 2",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 8251,
+            "data": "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"
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVe9LE2Ecv9vWlke9SZe6sk5fhI4EawbNRjvTLMiycBqklWPa/DF2w6mgmfmq6I1rEQRBhfbLXkQ/tCCQLqPAKAJ/QFN7UYqL8oVjxchKaPc8933qbi79A/qyY5/PfX8+z/O5O6bEU+NmC/JLC/ILd7M23sO7eGcrW567mc10ZLHYa/c67NU1TDHvsDfV8W4va2JoClnISi3L/sSZkBm4eHGJ4h/nMy/RIJmL12C5g6jEDuKlkv5FK2hubKnZWu1lcxl6JN10un08g0vJLrT9TJ+XEkMCFNBRlJpKFWeJXjgogQQDH7/tyVMf/0740SuvtInjEcK7V5c8MZ7/ZjVIPHhqrGHXnrBVL/ED7/ss/b/mrKkSDww87Z6unyW8AtULWpMlPo3yp0j9MRQ/SfwfkX+E+D8j/pz4R32HRmuDNyzAA9gvQPwkzheg/1tcX9DL6k8JsJ4jeD4Sj+eZFaB+MV4ficfzh4n/Gt4f0h+vNyIo9ldQ7L+AD28Np4mezeBL/4XHDYmceMj360I3QwsY49pJCHc9uPumOkOPcEfZqg9X+zF2zdd/DRStRbgS9cZ4X36mYX9DMsJ5M2eyzy5gnHVuhhv0pSCMZ0lFWDfc49zWj3GkiT7JFxkQnkmp6roTwBjvzTqEX1SlPUpbwPihpn3osG89wj29E5P+9DSE/cXmudd9GHeGLqm0RRsQ5i9G9FwA42Pby7La6jeifZAJVqlu4CBY4CBY4CBY4CDYYYmDYMEPggUOggUOggUOggUOggUOggUOgiX9JMECB8ECB8EOy+pPET8IVj7PLOEgWPn8YcJBsPL1RgTF/gqK/f8v2EUESyufauU7HL2uvewWRkXFsR8VSaZNt7otykx4mcv9MdYpz1NxB3lXq5N3mwrZHEbCJW5bY53d7Wx2SV/HHKa0ufGE3YEm08SpTDGVYme/RTmRctJ/x4GpuJghGFtprd0THcLM6PbeG7gcfte2s+NTy/yXiesD4d4d5UPBMrOU/Ez8AtLRn1ELkTRNky/k3wYaQRnijQTJQQMwLtWNW6ybeAMbPAmgBLV4uOropY0XETuLDmaRrUeznPXoYmqsoKTpVkKSFsAKCIY7Rg1FOpIeNF4bSMGohoJquKOCuUDIRgr8vwEkkrA4"
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVdtLFFEYn9nddnOoHtLNS1mjQeiSYGqQZu2YZkGWhTdQKxc1r+yI6xqamk9FL9pGIBQV2s0eoosWBNJoFChJ4QVatYdaccN8cNlky8po55z5Ds2stv0BHXbY3+983/m+3znzmxkms6bUzKamZKWmpO1ns/kavpova2BzE7azUcXRLI6aLMWmklImgy821VXwZgsbz9AUGi4j5Wd0LXRcPT09ayzNt2q2vnUYm9W/2D1xeg7i0rwAeelfM/KGhtf1+2kQzMm5fyHKPJXYQbxU0r84Uq219aVxJRY2gaFHI+LPNk1EciExadk/IhalhS4BCugoSk2Filq8F04KIMnAJ+7WJKlPfiP8+LUhbeCEh/DOtZnPDBcXjGESdzaPV+074DbqJX7kfU9y7895Y6jE7X3PO6cr5wgvQPWcxmCJT6P1DlJ/HOVPkfhHFB8l8VnEX5D4WPuxsXLnrWTgdhwXIH8Krxeg/xtcX9DL6jsE2E8+1kfysZ45Aepn4P2RfKzfTeI38PmQ/ni/HkFxvoLi/AV889ZzGu+9GXhlu/S0KpATb/LDCtdt1xLGuHYQwm2P7g+XROoRbslZ8+F6L8bVi5Vf7OkbEC5EvTE+lBIVdrgqGOGkmXMx55cwjr4www20hyCMtYQirBvpKtvZi7Gnjj7Dp4chPBNS1HbPjjE+m40IvywKfxK+hPFjTdNgXvsmhLu6J6dsEeEI2zIS51/3YNzq6lBp0zcjzF/26Dk7xid25UQ3Vm5B5yAzrNLdwMGwwMGwwMGwwMGwIxIHw0IcDAscDAscDAscDAscDAscDAscDEv6SYYFDoYFDoYdkdV3kDgYVq5njnAwrFy/m3AwrHy/HkFxvoLi/P8bdhnD0sqnWvkOR69rC7uDUVErjO8FQfHb7nQmK1fCy1we9xmt8nUq7ihf3VDGm+PT2FhGwpnm7NoKk7nMWi19HWOZLGvtKVMxUqZZoTLFFIqdbclKRUqlf8+DoeJ8RDDZWeWmGq+IREZ38EHfFfe7xr0tn+oXP0/e7HN3784ddOYkSov7xS8g7f0ZtJBJ0zT5Qv45wCNohTgRIAVoAAZ/3bjluokTeMCTAE5QizdX7b20K2X4atGBFtl+NP+yH51PjVWUpG41LNICWAXJMGPQUKQj6UHjvYEVDGooqIYZFegCIxsoiP8GlgvDgg=="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVV1LFFEYntnddnUoL1Lzo8zRi9AlSdMoTdoxTYMsCz+KtHJR82vZWVwVNDOvim60jSAIKrQvu4gsLQik0SgxikJXaNUuSnFDpVy2WLIS2jln3kMzq20/oMMO+zznfc/7PufMMzNMnqXCzGZm5GdmZO1hC3gLb+Irm9iilM1sXFk8i6NGa5mxvILJ5cuM9dW82comMzSFhstA+Rmxs1u2LwzZDQGFWcFB/BdDj304KCeJ4iAuzQuQ9/bIUPTnufABPw3CODn3L0SZpxI7iJdK+hdHZkNdY8XWciubwtCjMclnWsZjufCErIKfMYvSQpcABXQUpaYiRC3eCycFkmTg43csaeoT3wk/dvWlNnjcQ3jnmrwn+gvfDJESd54eq92d4zaESvzA+970vl8LhgiJO/qfdk7XzBNejOo5DWESn0brp0j9MZQ/SeIfUXyUxGcRf0bi9o5D9irnzXTgDhwXIH8Srxeg/xtcXwiV1Z8SYD9HsT6Sj/XMC1A/F++P5GP9bhK/js+H9Mf79QiK8xUU5y/gm7eW03jvzeAL28XHtcGceJN7ql23XEsY49ohCLc/uPe6PDYU4dbC1R+u9WFsWqz56sheh3AJ6o3xvoy4yP21YQinzZxNOLeEcfz5GW6wIxxhrCUCYd1IV+W2Pow99fQpPjsS4Znw0va7Dozx2axH+Hlp1KOoJYwfalqGD3dsQLire2LSFhOFsC03deFVL8ZtrssqbfZGhPlLnlDOgfHxHYXxzTXR6BxkhlW6GzgYFjgYFjgYFjgYdkTiYFiIg2GBg2GBg2GBg2GBg2GBg2GBg2FJP8mwwMGwwMGwI7L6UyQOhpXrmSccDCvX7yYcDCvfr0dQnK+gOP//hl3GsLTyqVa+w9Hr2somMSpqhfGjOCR50+3OdOVKeJnL4z6jTb5OxR3kTU2VvDk5i01kJJxnLqirNporG0zS1zGRyW+oO2ksQ8o0K1SmmBKxsy1dqUip9O95MFScjwimIL/KaPGKSGV0e+/3X3G/a97V+qlxcW7iRr+7e2fRsLMwVVo8IH4Bae9Pr4VMmqbJF/LPAR5BK8SJQClAA9D768Yt102cwAOeBHCCWry5au+lXSnDV4sOtMj2o/mX/eh8aqyiJHUBsEgLYBUkw4xeQ5GOpAeN9wZW0KuhoBpmVKALjKynIP4bgTjAqw=="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVV1LFFEYntldd3MoL1Lzo8zRi9AlSdMoTdoxTYMsC1eLtHJR82vZWVwVNDOvim60jSAIKtQ+7CL60IJAGg0Towj8gFbtohQ3VMpliyUroZ1z5j00s9r2AzrssM9z3ve873POPDPD5FnLLWxmRn5mRtY+1shbeTNf0cgWpmxl40rjWRw12UpNZeVMLl9qqqviLTY2maEpNFwGys/omtu2c3FoTHAbs4KD+C8GZnw4KCeJ6oe4NC9A3uCxoejP8+H9fhqEcXLuX4gyTyV2EC+V9C+OzPrahvLtZTY2haFHY5LPNU/EcuEJWcafMUvSQpcABXQUpaYiRC3eCycFkmTgE3etaepT3wk/cf2VNnjCQ3jHurxn+kvfDJESd54dr9mb4zaESvzQ+5703l+LhgiJO/qed8xULxBehOo5DWESn0Hrp0n9cZQ/ReIfUXyUxOcQf0HiY+1Hxiqdt9KBO3BcgPwpvF6A/m9xfSFUVn9agP0cx/pIPtazIED9XLw/ko/1u0n8Jj4f0h/v1yMozldQnL+Ab956TuO9NwMv7Zef1gRz4k1+WOW67VrGGNcOQbjt0f03ZbGhCLcUrP1woxdj81L1V0f2BoSLUW+MD2TERR6sCUM4bfZ8woVljOMvznID7eEIYy0RCOtGOit29GLsqaPP8NmRCM+Gl7Tdc2CMz2YjwoMlUU+iljF+rGkePtq+CeHO7skpe0wUwvbc1MXXPRi3uq6qtNmbEeaveEI5B8YndxXEN1VHo3OQGVbpbuBgWOBgWOBgWOBg2BGJg2EhDoYFDoYFDoYFDoYFDoYFDoYFDoYl/STDAgfDAgfDjsjqT5M4GFauZ4FwMKxcv5twMKx8vx5Bcb6C4vz/G3YFw9LKp1r5DkevaxubxKioVcaPopDkLXc60pUr4WUuj/uMVvk6FXeYNzdW8JbkLDaRkXCexVhbZbJU1Julr2Mik19fe9pUipRpVqlMMcViZ3u6UpFS6d/zYKg4HxGMMb/SZPWKSGV0+x/0XXO/a9rT8qlhaX6yq8/dvbtw2FmQKi3uF7+AtPen10ImTdPkC/nnAI+gFeJEoBSgAej9deNW6iZO4AFPAjhBLd5ctffSrpbhq0UHWmT70fzLfnQ+NQIoSd0aWKQFEADJMKPXUKQj6UHjvYEV9GooqIYZFegCI+spiP8G4RzETw=="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVWtLFFEYntnddnOoPqSbl7JGg9AlwdQozdoxzYIsC2+gVi5qXtkRdQ3NzE9FX7SNQCgytJt9iC5aEEijkaAkhRdo1T7Uihtm4LLJkpXRzjnzHppZbfsBHXbY5znve973OWeemWHSq4rNbHJSRnJSygE2k6/iK/mSejY7bjsbURjJ4qipptBUVMyk8YWm2jLeXMPGMjSFhtNI+RgDC23Xz0zPCrtyLZqtb+3GdvUvdm+Mvg/i0rwAeV/caTlDw+v6fDQI5OTctxBlnkrsIF4q6V8cyZbquuKYoho2jqFHw2LPN06Ec0FRKZk/whalhU4BCugoSk0Fi1o8F07yI8nAJ+5VJahPfSP8xI0hrf+Em/COtenPDZcXjCESd5wbr9h/0GXUS/zo++7Enp/zxmCJ23pfdEyXzxGeh+o5jIESn0br7aT+OMqfIvGPKD5K4rOIvyTxsdbjY6WO24nAbTguQP4UXi9A/ze4vqCX1bcLsJ9crI/kYz1zAtRPw/sj+Vi/i8Rv4vMh/fF+3YLifAXF+Qv45q3nNJ570z9gvfKswp8Tb/KjMucd5xLGuHYAwi2PHwwXhesRbspa86G9B+PKxfKvttQNCOej3hgfTooIOVIRiHDCzIWoi0sYR16a4fpbgxDGWoIR1o10luzswdhdS5/lU0MQngkqaLlvwxifzUaEXxWEPg1dwviJpnEwp3UTwp1dk1PWsFCErWnx86+7MW52tqm0qZsR5q+69ZwN45O7syIbyregc5AZVulu4GBY4GBY4GBY4GDYEYmDYSEOhgUOhgUOhgUOhgUOhgUOhgUOhiX9JMMCB8MCB8OOyOrbSRwMK9czRzgYVq7fRTgYVr5ft6A4X0Fx/v8Nu4xhaeVTrXyHo9d1DbuDUVErjO95AbHb7nYkKlfCy1we9xrN8nUq7hhfWV/Cm2NT2GhGwunmzOoyk7nEUil9HaOZDEv1aVMhUqZZoTLF5IudrYlKRUqlf8+DoeK8RDCZGaWmKo+IeEZ36GHvNde7hn1Nn+oWP0/e6nV17ckedGTFS4v7xC8g7fkZtJBJ0zT5Qv45wCNohTjhJwVoAAZf3bjluokTeMCTAE5QizdX7bm0K2V4a9GBFtl+NP+yH51XjVWUpG41LNICWAXJMGPQUKQj6UHjvYEVDGooqIYZFegCIxsoiP8Gj6DFsg=="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVdtLFFEYn9ldd3Ool9S8lDVKhC4J1hqkbe2YpkGWlZcgtVzU1suys+yqoJn5VPSibQRSUKHd7CG6aEGwNBoFRiF4gVbtoRQ3ygeXLZaspHbOme/QzGr6B3TYYX+/833n+37nzG9mmHx7lY3NyizIyszexxbydt7KW5rY4rStbFJFMoujZmeFubKKyeMrzPU1vM3JGhiaQsNnolY0fMLmMsvQkOO324BGXD9EpHkj5OWOdR69IiTvXqZBNKdosFIhJE8ldhAvlfQvjqwGR2PV9konm8bQIwmGsy3jiVxMSnbhz4R5EyiEAjqKUlOxopbghZPCSTLw8bv2DPXJ74SXXXutjRgPEN61Jv+Z/uI3U5zEvWfG6vbm+k1REj/0vtfY92vOFCtxj/t513TtLOElqJ7XFC3xabR+itQfQ/mTJP4RxUdI/DPiL0h8tOPIaLX3lhG4B8cFyJ/E6wXoP4TrC1Gy+lMC7Oc41kfysZ5ZAern4f2RfKzfT+I38PmQ/ni/AUFxvoLi/AV889ZymuC9GXjluvS0LoITb/LDGt9t3wLGuHYkwu2P7r+tTIxCuLVo9YfrfRhb52u/enLWIVyKemN8IDMp7mBdNMIZM+dSzi9gnHxhhhvoiEEYa4lFWDfcbdnRh3Ggnj7N58QhPBNT3n7PgzE+m/UIvyyPfxK/gPFjTcvgsY4NCHf3TEy6EuIRduWlz73pxbjN16nS5mxEmL8ciOI8GJ/YWZTcXLsJnYPMsEp3AwfDAgfDAgfDAgfDDkscDAtxMCxwMCxwMCxwMCxwMCxwMCxwMCzpJxkWOBgWOBh2WFZ/isTBsHI9s4SDYeX6/YSDYeX7DQiK8xUU5//fsIsYllY+1cp3OHpdO9ltjIpaYvwoiTRsudNlVK6El7k8HjLa5OtU3GHe2mThbYZsNpWRcL6t0FFjtlkarNLXMZUpaHCcMlcgZZolKlNMqdjZZVQqUir9dx4MFRcigiksqDbbgyLSGd3+B+6r/nfNe1o/Nc5/mbjp9vfsKh70FqVLi/vFLyAd/Om1kEnTNPlC/j3AI2iFOBEuBWgA+uW6cYt1EyfwgCcBnKAWb646eGmXygjVogMtsv1oVrIfXUiNMEpStwoWaQGEQTLM6DUU6Uh60HhvYAW9GgqqYUYFusDIegrifwBQA71B"
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVdtLFFEYn9ldd3OoHtLNS1mjQeiSYGqQZu2YZkGWhTdQKxc1r+yIuoZm5lPRi7YRCEWWdrOH6KIFgTQaBUpSeIFW7aFW3DAfXDbZsjLaOWe+QzOrbX9Ahx329zvfd77vd878ZobJqC4xsynJmSnJqfvYLL6ar+JLG9ic+G1sZFEUi6Om2iJTcQmTzheZ6sp5cy0bx9AUGk4j5WM0LLRfPTU9K3TkWTRb3tqFfPUvdnesvh/i0rwR8m58Tc8dGl7L+WgQxMm5byHKPJXYQbxU0r84Uiw19SWxxbVsPEOPhsedbZqI4IKjU7N+hC9KC50CFNBRlJoKEbV4LpzkT5KBT9ytTlSf+Eb4sWtD2oAJN+GdazKeGS4uGEMl7jgzXrl3v8uol/jh9z1JvT/njSESt/U975yumCM8H9VzGIMkPo3W20n9cZQ/ReIfUXyUxGcRf0HiY21Hx8oct5KA23BcgPwpvF6A/m9wfUEvq28XYD95WB/Jx3rmBKifjvdH8rF+F4lfx+dD+uP9ugXF+QqK8xfwzVvHaTz3ZuCV9dLTygBkqYflztvOJYxx7UCEWx/dHy6O0CPcnL36Q0cvxlWLFV9saesRLkC9MT6YHBl6qDII4cSZc9HnlzCOujDDDbQFI4y1hCCsG+kq3dGLsbuOPs2nhSI8E1zYes+GMT6bDQi/LAx7EraE8WNN02Bu20aEu7onp6zhYQhb0xPmX/dg3OJsV2nTNiHMX3brORvGx3dmRzVWbEbnIDOs0t3AwbDAwbDAwbDAwbAjEgfDQhwMCxwMCxwMCxwMCxwMCxwMCxwMS/pJhgUOhgUOhh2R1beTOBhWrmeOcDCsXL+LcDCsfL9uQXG+guL8/xt2GcPSyqda+Q5Hr+tadjujolYY3/MD47be6UxSroSXuTzuNVrk61TcEb6qoZQ3x6WyMYyEM8xZNeUmc6mlSvo6xjCZlpqTpiKkTLNCZYopEDtbk5SKlEr/ngdDxXmJYLIyy0zVHhEJjO7Ag74rrneNe5o/1S9+nrzZ5+relTPoyE6QFveLX0Da8zNoIZOmafKF/HOAR9AKccJfCtAADL66cct1EyfwgCcBnKAWb67ac2lXyvDWogMtsv1o/mU/Oq8afpSkbhUs0gLwg2SYMWgo0pH0oPHewAoGNRRUw4wKdIGRDRTEfwP118Ta"
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVd9LFFEUntldd3MoH1LzR5qjD6FLkqZRmrRjmgZZFroWaeWi5k92FlcFzcynohdtIwiCCi3LHqIfWhBIo1FiFIGu0Ko9lOJWSrlssWQltHPvnEszq21/QJcd9vvuOfec7975ZobJt1SY2azMgqzM7N1sIW/h6/jKZrYodRMbX5bA4qjJWmYqr2Dy+DJTQzVvtrIpDE2h4TJQfkbPx83bFobtQpQxOziI/yIY7SNBucnUIMSleQPkOQ8Px3yeC+f8NAjj5Ny/EGWeSuwgXirpXxxZjfVNFVvKrWwqQ4/FppxunYjjwhOzC3/GLkoLXQIU0FGUmooQtXgvnBRIkoFP3LKkq49/J/zolRfa4AkP4V1r8h/rz38zRErceWq8dleu2xAq8f1v+zL6fy0YIiTuGHjSNVMzT3gxquc0hEl8Bq2fJvXHUf4Uib9H8TES/4T4UxK3dx60VzlvZAB34LgA+VN4vQD9X+P6Qqis/rQA+zmC9ZF8rGdegPp5eH8kH+t3k/g1fD6kP96vR1Ccr6A4fwHfvLWcxntvhp7bLjyqDUaWulft6nEtYYxrhyDccf/Oq/K4UITbjKvfXe3HuG6x5qsjZx3CJag3xnsz4yP31YYhnD57JvHsEsYJ52a5oU5sX6wlAmHdaHfl1n6MPQ30ST4nEuHZ8NKO2w6M8dmsR/hZafTD6CWMH2haRw51RiHc3Ts5ZYuNRtiWl7bwsg/jdtcllTZnA8L8RU8o58D42HZjQktNDDoHmWGV7gYOhgUOhgUOhgUOhh2VOBgW4mBY4GBY4GBY4GBY4GBY4GBY4GBY0k8yLHAwLHAw7Kis/jSJg2HleuYJB8PK9bsJB8PK9+sRFOcrKM7/v2GXMSytfKqV73D0urayyYyKWmH8KA5J2XizK0O5El7m8rjPaJevU3EH+LrmSt6cks0mMRLONxfWV5vMlY110tcxiSlorD9hKkPKNCtUppgSsbMtQ6lIqfTveTBUnI8IprCgymTxikhjdHvuDlx2v2nZ2fahaXFu8vqAu3dH0YjTmCYtHhS/gLT3p9dCJk3T5Av55wCPoBXiRKAUoAHo/XXjlusmTuABTwI4QS3eXLX30q6U4atFB1pk+9H8y350PjUCKEndKlikBRAAyTCj11CkI+lB472BFfRqKKiGGRXoAiPrKYj/BhEgwpM="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVV1LFFEYntnddnMog9T8KHP0InRJ0jRKk3ZM0yDLwtUirVzU1o9lZ3FV0My8KrrRNoIgqNC+7KJPLQikySgxisAPaNUuUnEjpVy2WLIS2jln3kMzq20/oMMO+zznfc/7PufMMzNMvq3CymZlFmRlZu9ijbyNt/DmRrYodSMbX5bA4qjJXmYqr2Dy+DJTXRVvtbMpDE2h4TZQAcaqmU1b5/qHDRPG7JBg/ovQNDIQnJtMcRCX5g2Qd/dQf8znmQguQINwTs4DC1HmqcQO4qWS/sWRVV/bULG53M6mMvRQbMqp5tE4LiIx2/gzdl5a6BaggI6i1FSkqMV34aQgkgx89JYtXX3sO+FHLr/Shox6Ce9Ymf9Ef+6bIUrirpMjNTtzPYYwie97353R82vOEClxZ+/TjqnqWcKLUT2XIVziU2j9JKk/gvLHSXwCxYdI/BPiz0l8uP3AcKXregZwJ44LkD+O1wvQ/y2uL4TJ6k8KsJ/DWB/Jx3pmBaifh/dH8rF+D4lfxedD+uP9egXF+QqK8xfwzVvNaXz3pu+l4/zjmhBkqftV7hvuBYxx7VCE2x7ceVMeF4ZwS+GKD1d6MLbMV3915qxBuAT1xnhPZnzU3ppwhNOnTyeeWcA44ew019eO7Yu1RCKsG+w0b+nB2FtHn+BzohCejihtu+3EGJ/NWoRflEY/il7A+KGmeeBg+zqEO7vGxh2x0Qg78tLmXndj3Oq+qNLmrEeYv+AN45wYH91WmNBUHYPOQWZYpbuBg2GBg2GBg2GBg2EHJQ6GhTgYFjgYFjgYFjgYFjgYFjgYFjgYlvSTDAscDAscDDsoqz9J4mBYuZ5ZwsGwcv0ewsGw8v16BcX5Corz/2/YRQxLK59q5Tscva7tbDKjopYYP4pDUzbc7MhQroSXuTzuN1rl61Tcft7SaOatKdlsEiPhfKuxtspkNddbpK9jElNQX3vcVIaUaZaoTDElYmdHhlKRUunf82CoOD8RjLGg0mTziUhjdLvv9V7yvGva0fKxYX5m7Fqvp2t70YCrME1a/Ez8AtK+n14LmTRNky/knwM8glaIE0FSgAagD9SNW6ybOIEHPAngBLV4c9W+S7tUhr8WHWiR7UfzL/vR+dVYRknqlsMiLYBlkAwzeg1FOpIeNN4bWEGvhoJqmFGBLjCynoL4byfmwWE="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVdtLFFEYn9nddnOoHtLNS1mjQeiSYGqQZu2YZkGWhTdKKxc1r+yI6xqamU9FL9pKIBQV2s0eoosWBNJoFChJ4QVatYdaccN8cNlkydJo55z5Ds2stv0BHXbY3+983/m+3znzmxkms7rEzKamZKWmpO1ns/lqvoovrWdzE7azUUXRLI6aLEWm4hImgy8y1ZbzZgsbz9AUGi4j5WfMzbdfPzs1Y1w8btVsfe8Q+tS/2D1xeg7i0rwR8to8GXmDQ+s4Pw2COTn3L0SZpxI7iJdK+hdHqrWmriSu2MImMPRIRPyFxvFILiQmLftnxIK00CVAAR1FqalQUYv3wkkBJBn4+P3qJPXp74SfvDGoDRz3EN6xNvOF4cq8MUzizvNjlfsOuI16iR/52J3cszhnDJW4vfdlx1TFLOH5qJ7TGCzxKbTeQeqPofxJEv+M4iMkPoP4KxIfbT02Wua8kwzcjuMC5E/i9QL0f4frC3pZfYcA+zmB9ZF8rGdWgPoZeH8kH+t3k/gtfD6kP96vR1Ccr6A4fwHfvPWcxntv+t/Y2p5XBiJLPS533XUtYYxrByHc8uThUHGkHuGmnDWfbvZgXLVQ8c2evgHhAtQb40MpUWGHK4MRTpq+GHNpCePoy9Ncf2sIwlhLKMK64c7SnT0Ye2rpc3x6GMLTIYUtD+wY47PZiPDrwvBn4UsYP9U0DuS1bkK4s2ti0hYRjrAtI3HubTfGza52lTZ9M8L8VY+es2N8aldOdEPFFnQOMsMq3Q0cDAscDAscDAscDDsscTAsxMGwwMGwwMGwwMGwwMGwwMGwwMGwpJ9kWOBgWOBg2GFZfQeJg2HlemYJB8PK9bsJB8PK9+sRFOcrKM7/v2GXMSytfKqV73D0urawOxgVtcL4kR8Uv+1eR7JyJbzM5XGf0Sxfp+KO8lX1pbw5Po2NZSScac6uKTeZS61V0tcxlsmy1pwxFSFlmhUqU0yB2NmWrFSkVPr3PBgqzkcEk51VZqr2ikhkdAcf9V5zf2jY2/SlbuHrxO1ed9fu3AFnTqK0uE/8AtLen0ELmTRNky/knwM8glaIEwFSgAZg8NeNW66bOIEHPAngBLV4c9XeS7tShq8WHWiR7UfzL/vR+dRYRUnqVsMiLYBVkAwzBg1FOpIeNN4bWMGghoJqmFGBLjCygYL4b3OpxVY="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 4",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 9166,
+            "data": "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"
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 5",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 5014,
+            "data": "eJy9WF1IFFEUvjOzu+r4r+tvZqMF2VKgrviStCMaBgUGLtFTtPmXILviaqAE+l70HBHhUwQRQkRPi7NQ9Edi1ENITxEIQQ8S9dRDzezMObP33rnuuqmHlpm55++73zl3zqQ6PDMe1wb6Rwb6B89q0cRMYjoxuaBd6jmpdYye0GxtLDkaGxtXLyRGY3NTiXhSC6sSoWTboJ9J2lmPkF2Jay+xC7Q06CLHfBPIkpNFJpiNDMzP3hjvHktq3d2q1HhqMPqnrSTdH/y7eOz4lwgHEQzedIdN+SQ2sB+fpRgsBhjoeRq4CtwFybFNR5Zhff29JS06Rn53emniwcpzNnUEwecwaNIf0vzsGhtuKpyROsDWlBY5IvjLYYp5TC3lSp07gjfzbiSmuGIDnc79H7Wzr0F9vyK36rk2ZeSixcicoKTW1aUiiPsTlmwJy052FH53tJighyJrHY9fbqTAAXr81x1lbeX33b4nmQ7eivywr4bsnUGUmZNlBhlHKx6y8uSmsVr5KhWlKAimN2xkqXUH2foukRXMGRwxTBTduTgFU2BfggeXCLmmDYM6kyjXIdl7ZAeUyDoI9d82Xtz6wFDQqosSXUxML0wm4uFBrVN17ofj0dmpWHxyftqZ9Z3qyPzsRGzUPNS9qiKKxKzn6k9D5A8nZyDzmvke2asDIUxoi8ldnokKLhJSt98Hoe5gqQvqEslLCt8Z15FqdOR6bMbsyHCPWnRuNXXv5+fFM9D89Lixml8ikvkvFABLKbNAC3zM4Gehp9LiVBYofejmWjiJ2uERbkIuasHs8kYNkZ1PUiydYnWXz/wFJIFFJh7JxqIBFiqDItq6n4h5cbcO7nIg64E1R140DovfUUlt4HQEbFrhBlZCPoLIMYdkV/Yw2CDRMB7OM6MYiUbLK1e/9t6+9hpL4szMtHdJfE6moaPD4adzb1OPnK9hpchcLDZ/AZEFluQQYG8G1FQGP0Vfif6xLbx0c7Ndl0uIXXQvpQ81WBI164E1x5I0c1hYBvuYjxndm5cAkwkbqdQDNSrLzEW/QOluCSx4Bhs8GSwitEBkuTwLC6esoDLRyh2wAAQJQGFTkyYMAza4Ug83deDldreL0OnuINhw3U0oEdWm2NEz//mJKJXmpcr8BfwCC36XNYCFylBCvHgzC1xNRKRaBQYNNI9ck/XAmmPP1nBYkPFqcKoCG1iRgHHJg/GsotqMV4INN24oaMJxoxIBH7Vkp4kis3wESR58lAN2uKGxlFLe24bz5wtDsYiwWAnIAgusPmbAgYaMl4EbpoFXOSbOIjprVNpEq1zAVm6lkY+jsHGgxUkR6y6VcQGr+IABJiC+hfGFH1LAvQVUtXBTAc54DiAeDtiQDEMTOAhlFiz9P+P6clw="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 6",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 5014,
+            "data": "eJy9WF1IFFEUvjOzu+qkabaV9mNjBeWWkG70krRTGgQFFm4/j23+ZdiuuBkVQfkYRM9RENFz0A8SEYuzT0VgD2kQEhURCEI/EgVlYM3szDk79965jpp6cZi593z3nO9+59y546rNPe1JrXFPS+Oepn1aPNWT6k51XtCO7timbWmt0WxrIt2aaGtXD6ZaE2e7Usm0FlUlQrWJGN0n+qrTDx8EA3dx/PjrW0e+TH4ztr4r+dFfMZKBPtgdvFF2uGnga9ejBkngGOC6DwFBy+NkK4J1yc7dao19vefa69vSWn29KlXUNsX/VBdlB8J/L27a/DbGekDA6ajVRsQAu/ukgeFiAECfISBvwFUQn2U67QqMvxyy2nodPVed+TB07teDDOsAyfsAKvVOWp9Zc8NF5WSMrgBulVnRRCQ/VU8pj6Elv9D+HryVz3tikisG6HTs/8idfQ/rC+T5iqb7Lcrwk8XI7aC0VlenIokDHVYbE6adTNv41dFLMEnvLaypGb/6KgMToMYHryuDd37eaHi/63LH7Ttjsaf23ZC9I4gi8zEZZpysuMlK0qPG/dJnmX5KgnD2s80s89hh9mmWzOasGWwxDNQ/fXLmLIF9Cy9eINSaBoZ1JpDfJpl/ZosTyNoIv6futR2LDtMSmAZRoEOp7gudqWS0SduuOs/NyXhvVyLZ2dftnPXb1Za+3o5Eq7mpd6qKyBMz7lefhmg+7JzJbdZrZjw2XxtCGDDXLO1mGGjOSULpFnoj1NUupnTWziMzanNfGVeRarzlVKLHrMjoDrVg//3Mze9vLu6G4t/r1jdX/BKRzL9ICJBSboBu8DGDn4WeRktTWWAM4LQ8wgm0AbrwEEHWorPLmzV4ztqfXJg6xaqugHmFJAEi54+4uWjAhYqgiJYeJGJd8kuH6XLI1WHhqIvGcQk6JqkaJq0HTBU8wEgkQJA5xpDszK4DDAoNx8N55ihGoREZP/Fx57WTzzElzpmZ9U5JwIlUu7E5+ujsiwx8DSsF5mCheYVECEzJGuC+GlhTEYKUfEX6cHX08qXRDbpcROykexkDaMGUqK4OC8eUrOa4sAo2MB8zurcuISYSFtISD9ZoLDYHgwJjfkmA4BVc5algAaEbeJZLXFw441IqEm2chgtQkIAUFjWpRDeAwZGV8LACZuWrO8/Qqe4wYLjqJlQT5abQsTP//MSUUvNWZl6hoADBr7IcuFARioiXbmaClxGRqFaCwQLFI5e7Oiwca7ac44KKL4NJZYCBEQkUlzwUdyXVVrwUMNxxQ1ETHjcqEeixnEx3osisHmEyAz1KgDs80FyWULMnjEv2zxeGYglhqRKSBQjMPkbAAw0VL4ZpGAZe5RjYJbTrqLSFVjmHVdxIBe9HYf1AiZMCdrpUzDks4x2GGIf4FsYXfkSB6WvBtBwelsJk3AfgDw/YiAyHJmgQyQ1Y9n8tAY4R"
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 2",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 8251,
+            "data": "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"
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVetLFFEUn9ldd2uoPmTmo6yxIHIpsNYgbWnHNAuyLFYNUstlNZ/tmC/Q1PyURKBtBUGQpT3UD9FDC4Kl8dHD6OkDWrUPpmmUkbLFkpXUzr1zbs2o5R/QYYf9/e4595xz7/3NXCY2N83GRkaYIyOitrJxfC6fw6cXswmha9jV1mAWey35VktqGhPDWy0FmbwtnzUwNIVs3ETNyn7HGZAFcDPFeYt/XHUYFBDSFniVnbBUOn4iO+3A474th9qzzS8aq4ztKx++1MzrMb01q9YI1k/ChBj26KLx8MCzmtFku3FYGm/DccJHlKfeqBIriI9K+hctsjCvKG19aj4bytBdQYajpb0rOL+1UXHfgyZM0BD0qqMoNeUv9uJ5cNBcEgy8tz43XH3gK+HJ5x9rvXvdhNfOj72rP/nFFCDxkbKe7C3bXCYfie963WRs/jFm8pe403GvdihrlPBElG/E5CvxITR/kOTvQfH9xP8G+buI/z3ibcTfXb2nO2PkshG4E/sFiO/H8wWo/xznF3xk+QcFWM8+3B+Jx/2MCpA/Bq+PxOP+XcR/Ae8PqY/X6xYU+yso9l/Ah7eQ03jOpvWB/dSdbG9OPOQbmeNXxicxxrkXIVx189rT1BU+CJfHzxuoacY4ZyLrszN6McJJqDbGOyJWB+zM9kU4fPjY2spJjIOPD3Ot1X4I4178EdZ11qVvaMbYXUAf4aMDEB72S6lqdGKM92YJwvdTAm8HTmJ8S1Pasbd6KcJ1DX399qBAhO0xYWNPmjCuGD+r0kYvQ5g/4/bhnBjv3xgfXJK1HO2DTLBKdQMHwQIHwQIHwQIHwXZKHAQLfhAscBAscBAscBAscBAscBAscBAsqScJFjgIFjgItlOWf5D4QbDyfkYJB8HK+3cRDoKVr9ctKPZXUOz/f8FOI1ha+VYrLxP0uc5n1zEqagb7lrjIsOpqrVE5Ez7mcv8Uq5DPU3G7+ZzidN5miGJDGAnH2uLyMi229MIc6XYMYcyFeQctVtSZZobMFJMkVrYblR0pO/17HJiKm9IEE2fOsOR6mghjdNuvO865XpVsLn9XNPGh75LD1bApoWMkPkya3CLegLTnp9dCJE3T5Ib800AjaIY4MFdy0AD0/6rGTVdNHMAGbwIoQS0ertrzaGeKmNqLDnqRrUczm/XopuTwoqTu5sAkLQAvCIYRvYYiFUkNGq8NpKBXQ0I1jKigLxCyngL/LxUr39A="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVWtLFFEYntldd2uoPlSbl7LGgsiloLIga2vGNAuyLFYLui/rZl7aMc2ii+WnJAJtKxCKLO2ifoguWhAsjZcuSpZ5gVbtg2kaZqRssmVltXPOvIdm1OwHdNhhn+e873nf55x5ZoaJTbM72MgIS2RE1Bo2TkgTUoXEI+yWJfPZebZQFketGTZrgp2JEWzWg0mCI4MNY2gKjX6OGmMUDeRfOtzZw9m3Zerm1HdwWdqf7MrFRh7i8rwIedFfYrbW1k2qgAaifZJf1hlrjusXGuddeN6/Yn91iqW+NNdcPefpK92EZu6dRTNftH0SB6W0Z1fNB9pfFPTudJq75PkqnCd+RHWKzRqpg3Rp5H9pRGamH7IvTshglzB0Y0jYyeMts/mABVFx30MGORAEyg0UpaUCJS2+CyeNJ8nAW4rTlmt3fyV85+Va/ZQWL+GFE2Mfms4OcEEy785qTlm91sMZZb7xTZm5/EcfFyhzt+tRYWdyL+HbUb1uzl/mnWh9B6nfjPLbSPwtijeSeA/iVSTelLe5aV/3dTNwN46LkN+G14vQ/yWuLxoV9TtE2M82rI/kYz29ItSPwfsj+Vi/h8Sv4PMh/fF+vaLqfEXV+Yv45k3mdb57U/nEee5ByhReusl3kvpv9A9hjGtPRTj37q26hNlGhE/ET2gvKMc4dTD5szt6GsI7UG+M10fMC9qQ4o/w8q5TC3KGMA493cVX5gUgjLUEImxoKEpcWo6x9yB9TIgOQrgrYE9uqRtjfDbTEX68J/h+8BDG93THa7bmzUC4qKS1zRkSjLAzJrzveRnG2f35Gn30TISFC14j78Z417L40KPJs9A5KAyrdjdwMCxwMCxwMCxwMGyDzMGwEAfDAgfDAgfDAgfDAgfDAgfDAgfDkn6yYYGDYYGDYRsU9TtIHAyr1NNLOBhWqd9DOBhWuV+vqDpfUXX+/w07gmFp9VOt/uig13UGu4jRUKOMb9unhs29WWhWr4SXuTI+bGQr12n4TULqkUTBERbFLmRkHOuIS0+yOhIzU+Wv40LGkpm+12pDynSjVKaYHVJnp1mtSK3073kwNPwwEUycZZ81zScinDGsu+266Hl9dNWJ94cGP7Rec3lKVmyp6Y4PlxdXSF9A2vcz6SGTpmnyhfxzgEfQCmlivBygAZjG6saP1E2awAOeBHCCVrq5Wt+lHy1juBYDaFHsR/cv+zEMq+FHyerGwSI9AD9IhhmTjiIdSQ8a7w2sYNJCQS3MaEAXGNlEQfw3hqTzGg=="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVWtLFFEYntldd2soP2TmpazRIHIpuliUtTRjmgVZFqsV3ZfVzEs7phlUan5KItC2giDI0i7qh8jSgmBpvJQZXcwLtGofTNNQS2WLJSupnXPmPTSjZj+gww77POd9z/s+58wzM0xseqKNjYwwR0ZEbWDjhHQhTUg6we5YsYhdaA1lcdSSabUkJDIxgtVyLFmwZbJhDE2hMcxRk4yQviWrhupbuCnxUT7ewiBX0dLgvXEZxUNcnhchr3FX/bzP/f7V0EBM9PbKOWfJd/xC46IDz/tVH6lLNTeWF5jq5te/0U1r5T6YNYtE66A4IqU9u2462vmqaGCf3dQjz9fiPPETqlNq0kgdpEsj/0sjMivjeOLyhEx2BUM3B4edzm4L4f0XR8X9CB7hQBAoN1CUlgqQtHgunDSVJANvK01foz3wjfB9V5/rfdrchBdPj31kPP+VC5R5b05r6vqNLs5X5lvfVZqqfg5xATJ3Oh4Xd6cMEL4H1evl/GTejdZ3kfqtKL+DxN+jeDOJ9yFeS+IthdtbDvfeNAF34rgI+R14vQj9X+P6oq+ifpcI+9mN9ZF8rGdAhPoxeH8kH+t3kfg1fD6kP96vW1Sdr6g6fxHfvBm8znNvap7aLzxM9eGlm1yRPHxreBRjXHsmwgX37rxMCPFFODd+WmdRFcZpIylfnNGzEN6LemO8OWJh4JZUP4TX9JxZnD+KcejZHr6m0B9hrCUAYUNTSdLKKozdx+hTQnQgwj3+BwvKnRjjs5mN8JODQQ+CRjG+r8tu2Fk4B+GSsvYOe3AQwvaY8KEXlRjnDV/W6KPnIixccvvyToz3r44PPZkyD52DwrBqdwMHwwIHwwIHwwIHwzbJHAwLcTAscDAscDAscDAscDAscDAscDAs6ScbFjgYFjgYtklRv4vEwbBKPQOEg2GV+l2Eg2GV+3WLqvMVVef/37DjGJZWP9Xqjw56XWeyyxgNNcH4vmdm2ILbxSb1SniZK+NjRp5ynYbfJqSdSBJsYVHsUkbGsba4jGSLLSkrTf46LmXMWRmHLFakTDdBZYrZK3W2m9SK1Er/ngdDw48RwcSZD1vSPSLCGcOmu44rrrcn1+V+PD7S337D4Spbu6OhNz5cXlwtfQFpz8+oh0yapskX8s8BHkErpImpcoAGYJysGz9eN2kCD3gSwAla6eZqPZd+ooyxWgygRbEf3b/sxzCmhhclq5sCi/QAvCAZZow6inQkPWi8N7CCUQsFtTCjAV1gZCMF8d9x0fBD"
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVWtLFFEYntldd2soP2TmpayxIHIpuliUtbRrmgVZFrtWVJbLal7bMW+gqfkpiUDbCoIgS63UD9FFC4Kl8ZYZXb1Aq/bBNA21VLZYspLaOWfeQzNq9gM67LDPc973vO9zzjwzw0SlxVvZsFBjWGj4dtbEpXGpXEIOu3/9SnaFJYjFUXOGxRwXz0RyFnNmEmfNYIMZmkJjTE/NMCoGV28cbW7nnaZwL09uRM90tHjuWEvVQVyc5yGv6WDzks9DvnXQgI/39Mg/Zy6y/0Ljoh3P+9SdaEwxvq4u1jUua36jmtOh/2BUrOQtI/y4kPb0uu5kz8vS4Ribrl+cb8B5/CdUp1KnEDoIl0L8F0ZYVnp2/Lq4DHY9Q7cFBp/O61xq8F0VbvoROK4HQaBcQ1FKyk/Q4r5w0mySDLyzMm2z8tg3wmOuPlN7dboIL5sb9Uh7/qveX+QD+R0p23Y49d4i3/OuRlf7c1TvJ3KH/XFZX/Iw4YdRvQG9j8j70PpeUr8D5XeT+HsUbyPxQcQbSLy9ZF974sANHXAHjvOQ343X89D/Fa7Pe0vq9/Kwn0NYH8nHeoZ5qB+J90fysX4niV/D50P64/26eNn58rLz5/HNm2dQue9N/RPbhYcpXgbhJt9NGrs5NoExrj0f4eJ7t1/ELfVGuCB6Tk9pLcap48lfHBELED6CemO8K3SF/+4UH4Q3959ZVTSBcdDZfkN9iS/CWIsfwprW8oQNtRi7MulTXIQ/wv2+scXVDozx2SxEuCk24EHABMb3VXktB0oWIVxe1dVtCwxA2BYZMvq8BuPCscsKdcRihLlLLm+DA+Ojm6KDcpOXoHOQGFbubuBgWOBgWOBgWOBg2FaRg2EhDoYFDoYFDoYFDoYFDoYFDoYFDoYl/UTDAgfDAgfDtkrq95I4GFaqZ5hwMKxUv5NwMKx0vy5edr687Pz/G3YKw9Lyp1r+0UGv6wx2LaOgphnfD88PXn6rTCdfCS9zaXzSKJSuUxj2cqk5CZw1OJxdw4g4ympKTzJbE7JSxa/jGsaYlX7cbEHKVNNUppgjQmebTq5IrvTveTAUhkkiGJMx0ZzmFhHCaHbesV9xvs3dWvAxe3yoq8LurNqyv2UgOkRcXCd8AWn3T6uGTJqmyRfyzwEeQSuEidligAagnambYapuwgQe8CSAE5TCzVW6L/V0GZO1aECLZD+qf9mPZlIND0pUNwsWqQF4QDLMaFUU6Uh60HhvYAWtEgoqYUYBusDIWgrivwHRtfPn"
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVWtLFFEYntldd2uoPlSbl7LGgsiloLIoa2vXNAuyLFYLurqs5rUd8xaamp+SCLStQCiytIv6IbpoQbA0XrKULPMCrdoH0zRMSdlkycpq55x5D82o2Q/osMM+z3nf877POfPMDBOeHGNlg4NMwUEh29kILplL4mIz2f3rVrIrLP4sjppTLeboGCaMs5jT4jlrKhvA0BQaIwZqmlE/WnT1VO8Av+FgumpZc4+hWPmT3bJWWw1xcZ6HvCFX2IHGpjnV0ICPmeORc96cb/+FxiU7nvesPlGXaGquKNDXLXv+RjWr3fDBpFjJWz7zY0Laixv6k92vigeP2PR94nwtzuOHUJ0yvULoIFwK8V8YwekpGTFro1PZdQzd6hdwJrtjqdFrVUjEd78xAwgC5RqKUlLeghb3hZNmkmTgHWXJm5THvhJ+5Fqjel6Hi/CS2eFPdBdGDT4i789pT9y2w2nQinzPu0p91Y9hg7fIHfanJb0Jg4QfQvX6DZ4i70Xre0j9dpTfReLvUbyVxAcQryXxtsJ9bXH9t/TAHTjOQ34XXs9D/9e4Pq+V1O/hYT8HsT6Sj/UM8lA/DO+P5GP9ThK/js+H9Mf7dfGy8+Vl58/jmzfXqHLfm5p628XHifOMwk2+Hz9ye2QcY1x7PsIFD+42RS/VIpwbOau7uArjpLGEL47QBQgfRr0x3hW0wmd3oifCm/rOrsofx9j/XJ+xptALYazFG2FNS2ns+iqMXWn0aS7UB+E+r6iCCgfG+GwWIvwsyveR7zjGD1XZDQcKFyFcWt7ZZfPzRdgWFjj8shLjvJEihTp0McLcZZfW6MD46MZI/6yEJegcJIaVuxs4GBY4GBY4GBY4GLZF5GBYiINhgYNhgYNhgYNhgYNhgYNhgYNhST/RsMDBsMDBsC2S+j0kDoaV6hkkHAwr1e8kHAwr3a+Ll50vLzv//4adxLC0/KmWf3TQ6zqVXcMoqCnGt0PzA5bfKdHLV8LLXBqfMPKk6xTGvVxSZixnDQhhVzMiDrdGpMSbrbHpSeLXcTVjSk85brYgZaopKlPMYaGzTS9XJFf69zwYCuMEEUyEKc6c7BYRyGh23rNfcb7N2pr7MWPsU+dNu7N88/6G/shAcXG18AWk3T+dGjJpmiZfyD8HeAStECZmigEagG66bsbJugkTeMCTAE5QCjdX6b7UU2VM1KIBLZL9qP5lP5oJNTwoUd0MWKQG4AHJMKNTUaQj6UHjvYEVdEooqIQZBegCI+soiP8GgDn1Sg=="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVetLFFEUn9ldd2uoPlTmo6yxInIpqLYga2rXNAuyrFYLKqtltc1HO6YpaGp+SiLQtgIpyNIe6ofooQXB0vjoYVSWD2jVPpimUUYuWyxZie3cO+fSjFr+AR1c/P3uOfec373z2x0mNj3JzkZGmCMjojaycXw6n8bbcthdK5ewi61hLM5aMq2WxCQmhrdajiXz9kzWwNAUCreRmlC4hYUJtubmjBGnAUVwHWSkdQ7qNrWX7rwghK2DAULSNL/805Yi5wiKc068HlB3pDHV/Kq6mGtc8OS1Zkq78b1ZtUSwfhGGxLKnV7ij3S/LBhIcXJ+03oDrhM+oTyWnEieIH5X0X4zIrIzspBWJmexKhm4NNZzI65hvClwaFfczdMgIgkC5jqLUVJCoxffBRZNJMfCOyvQ16gPfCU+49Ew7o8NLePnU2Af6M9+MwRLvz29P3bDJY/SX+La3NVztr0FjkMRdzoflvSkDhO9F/fqNARLvRft7SP92VN9F8u9QvpXkPyLeQPJtJTvaDvdf44C7cF6A+i68X4D5zbi/4C/r3yPAefZgfaQe6xkQoH8MPh+px/o9JH8Z3w+Zj8/rFRT3KyjuX8APb7pJ43s29Y8dZ++nzjCJD/l2svu6exhj3HsmwsV3br5InO+PcEH8lO6yWozThlK+uqJnIbwPzcZ4S8Ti4K2pAQiv6Tu5tGgY47BTfab6kkCEsZYghHUtFbZVtRh7j9HH+ehghPsCDxZXuzDGdzMb4UcHQ+6FDGN8V5PXtLtkDsIVVZ1djtAQhB0x4YPPazAudJeqtNFzEebPe/1NLoz3r44Py02Zh+5BZlilu4GDYYGDYYGDYYGDYVskDoaFPBgWOBgWOBgWOBgWOBgWOBgWOBiWzJMMCxwMCxwM2yLr30PyYFi5ngHCwbBy/R7CwbDy83oFxf0Kivv/b9gxDEsrv9WU4qWDfq4z2eWMihonfuydaVh0o5xT7oQfc3l+VBTK96lM2/m0HBtvN0SxyxgJx9rjMpItdltWmvR2XMaYszIOWaxImWaczhSzT5zs4JSKlEr/XgehMo0SwcSZD1vSfSLCGd3mW86Lnje56ws+ZA996rzq9FSt3dXUHx8uba4T34C070+vhUqapskb8s8Aj6Ad4sJkKUED0P9rmmmsaeICDvgmgBPU4sNV+z7a8SpGa9GBFtl5NBM5j25UDz9KUjcJNmkB+EExrOg1FJlIZtD4bGAFvRoaqmFFBbrAyHoK8r8BQJzs2Q=="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVWtLFFEYntldd2uoPlSbl7LGgsiloLIga2vXNAuyLFYLsovLal7bMW+hqfkpiUDbCoQiU7uoH6KLFgRL46WLkmVeoFX7YJqGGSmbbFlZ7Zwz76EZNfsBHXbY5znve973OWeemWHCU2KtbHCQKTgoZBsbwaVwyVxcFrtv3Up2hcWfxVFzmsUcE8uEcRZzegJnTWMDGJpCY8RATTOyRosvn+gb5EsOZKiWtfTyUcqf7Oa12lqIi/MGyCv9Era/qXmOERrwsXM8cs+aC+y/0Lhgx/OetccakkwtVYX6hmVPX6lmdRjemRQrecsnfkxIe1aqP97zomTokE3fL87X4zz+I6pToVcIHYRLIf4LIzgjNTN2bUwau46h2/wCTuV0LjV6rQqJ+O43ZgBBoFxDUUrKW9DivnDSTJIMvLMiZaPyyFfCD11pUs/rdBFeNjv8oe7cqMFH5AO5HUlbtzsNWpHvflOtr/kxbPAWucP+qKwvcYjwKFRvwOAp8j60vpfU70D53ST+FsXbSHwQ8XoSby/a2x4/cF0P3IHjPOR34/U89H+J6/NaSf1eHvZzAOsj+VjPEA/1w/D+SD7W7yTxq/h8SH+8XxcvO19edv48vnlzjSr3val7Yjv/IGkestSdhJEbI+MY49rzES68e6s5ZqkW4bzIWT0lNRgnjyV+doQuQPgg6o3xzqAVPruSPBHe2H96VcE4xv5n+o11RV4IYy3eCGtay+PW12DsSqdPcqE+CPd7RRdWOTDGZ7MQ4cfRvvd9xzG+p8pp3F+0COHyyq5um58vwrawwOHn1RjnjxQr1KGLEeYuurRGB8aHN0T6ZycuQecgMazc3cDBsMDBsMDBsMDBsK0iB8NCHAwLHAwLHAwLHAwLHAwLHAwLHAxL+omGBQ6GBQ6GbZXU7yVxMKxUzxDhYFipfifhYFjpfl287Hx52fn/N+wkhqXlT7X8o4Ne12nsGkZBTTG+Rc0PWH6zTC9fCS9zaXzCyJeuUxj3cMlZcZw1IIRdzYg43BqRmmC2xmUki1/H1YwpI/Wo2YKUqaaoTDEHhc42vVyRXOnf82AojBNEMBGmeHOKW0Qgo9lx237J+Tp7S977zLEPXdfszspN+xoHIgPFxbXCF5B2/3RqyKRpmnwh/xzgEbRCmJgpBmgAuum6GSfrJkzgAU8COEEp3Fyl+1JPlTFRiwa0SPaj+pf9aCbU8KBEdTNgkRqAByTDjE5FkY6kB433BlbQKaGgEmYUoAuMrKMg/hvmcPRy"
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVVlPE1EUnmlLqxPlQUQWRQdNjDQaFzSKNrYIookomlI1rjQFWe0gWwIC8iQxJmDVxMREFBSBB+MCmpg0DosixpUlsYAPCFIVFEg1jahEO/fOuXEGEH+AN530++4595zv3vlmholJT7CyEeHGiPDIzWwsl86lcYm57O7VS9kllhAWR82ZFnN8AhPNWcxZyZw1kw1laAqNET01xaj8sHztcHM7P88U6ePNDfGm9hbvLSupeoiL83rIc+5tXvB5wN8ADfgEb6+C0+Zi+y80ztnxvF/90aZU48uaEl3TouZXqhkd+ndGxVLeMsSPCmmPr+iO9TwvGzxo0/WL8404j/+E6lTpFEIH4VKI/8KIyM7ISVgVn8muZui24NAT+Z0LDf7LImN/BI/qQRAo11CUkgoQtHgunDSdJAPvrEpfrzz8jfCDl56ofTrdhJfPjLmvPfNVHyhyZ0FH6qYtLr2vyHe8qdXV/RzWB4jcYX9Q3pcySPh+VM+p9xN5H1rfS+p3oPxuEn+L4m0k/hHxRhJvL93VnuS8pgPuwHEe8rvxeh76v8D1eV9J/V4e9rMP6yP5WM8gD/Wj8f5IPtbvIvHL+HxIf7xfNy87X152/jy+ebMMKs+9aXhkO3sv1QdZ6lbySOXIGMa49myES27feBa/0BfhQtOMnrI6jNNGU744ouYgfAD1xnhb+JLA7al+CK/vP7mseAzjkFP9hoZSbF+sJQBhTWtF4po6jN1Z9HEuKhDhfv+4khoHxvhs5iL8MC7obtAYxndU+S17SuchXFHd1W0LDkLYFh02/LQW46KRCwp11HyEufNuX4MD40PrTCF5KQvQOUgMK3c3cDAscDAscDAscDBsq8jBsBAHwwIHwwIHwwIHwwIHwwIHwwIHw5J+omGBg2GBg2FbJfV7SRwMK9UzSDgYVqrfRTgYVrpfNy87X152/v8NO4FhaflTLf/ooNd1JruSUVCTjO/7Z4cuvl6uk6+El7k0Pm4USdcpDDu5tNxEzhoaya5gRBxjjc1INlsTs9PEr+MKxpidccRsQcpUk1SmmANCZ5tOrkiu9O95MBSGcSKYWGOSOd0jIozRbL1pv+h6nbex8H3O6EDXVburesPuFqcpTFxcL3wBac9Pq4ZMmqbJF/LPAR5BK4SJ6WKABqCdqpthom7CBB7wJIATlMLNVXou9WQZ47VoQItkP6p/2Y9mXA0vSlQ3DRapAXhBMsxoVRTpSHrQeG9gBa0SCiphRgG6wMhaCuK/AQG58is="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVftLFFEUntldd2sog8x8lDUWRC5FD4uylmZMsyDLYteK3stq5qMd0wyyMn9KItC2giDI0h7qDz21IFgaH2VGTx/Qqv3gI420VLZYspLauXfOpRk1+wO67LDfd8+553z3zjczTFx6op2NijRHRUavYS1CupAmJB1htyyZx861hbE4as20WRMSmVjBZj2ULNgz2XCGptAY4KgxxqSeBcv6axu5dku0n6/QJ2Y31fmuXUTxEJfnOci7ta125ueeQB4aiIm+PsdPW/Ocv9A458TzAZUHalLNr8vyTTWza9/oJjRx782aeaKtTxyU0p5eMR1se1nYu8th6pLnq3Ge+AnVKTFppA7SpZH/pRGVlXE4cXFCJruEoRtCw08ca57FB86PtvwIHeRAECg3UJSWCpK0eC+cNJ4kA28uSV+h3fON8F2Xnun9mj2EF02Me2g885ULlnn38abU1WvdnL/MN74rN1X87OeCZO5yPirqTOklfAeq180FyLwTre8g9ZtQfiuJt6N4A4l/RLyaxBsLNjfu775mAu7CcRHyW/F6Efq/wvVFf0X9DhH2sx3rI/lYT68I9WPx/kg+1u8m8cv4fEh/vF+PqDpfUXX+Ir55k3md995UPXGcfZDqhyx1J3ng+sAQxrj2FITz7958kTDLH+Gc+AlthRUYpw2mfHHFTEV4J+qN8frIucEbUgMQXtF1cn7eEMZhp7r4qgJsX6wlCGFDfXHS0gqMPYfoo0JMMMJdgXvzy1wY47OZhvDjvSH3Q4Ywvqc7Vre1YDrCxaUtrY7QEIQdsRH9z8sxzh24oNHHzEBYOO/x510Y714eH5adMhOdg8KwancDB8MCB8MCB8MCB8PWyxwMC3EwLHAwLHAwLHAwLHAwLHAwLHAwLOknGxY4GBY4GLZeUb+DxMGwSj29hINhlfrdhINhlfv1iKrzFVXn/9+wIxiWVj/V6o8Oel1nsosYDTXK+L5jSvicG0Um9Up4mSvjw0aucp2G3ySkHUkS7OHR7EJGxnF2S0ay1Z6UlSZ/HRcy5qyMfVYbUqYbpTLF7JQ6O0xqRWqlf8+DoeGHiWAs5v3WdK+ICMaw7rbzovtt9qqcD4cHe1quOt2lK7fUdcdHyIsrpS8g7f0Z9ZBJ0zT5Qv45wCNohTQxXg7QAIxjdeNH6iZN4AFPAjhBK91crffSj5YxXIsBtCj2o/uX/RiG1fChZHXjYJEegA8kw4xRR5GOpAeN9wZWMGqhoBZmNKALjGykIP4bGH/w+Q=="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVWtLFFEYntldd2uoPlSbl7LGgsiloLIga2vGNAuyLFaL7i2rmZd2TLPoZn5KItDWAqHI0i7qh+iiBcHSeOmiZJkXaNU+mKZhRsomS5ZWO+fMe2hGzX5Ahx32ec77nvd9zplnZpjo1Hg7Gx5mCQ+LWMfGCKlCipBwnN22bCG7wBbM4qg13WaNi2eiBJv1SKJgT2dDGJpCo5+jxhl9A/lXjnX2cEM7MnTz6jvECu1PdvVSIw9xeZ6DvDxP1Pbauik8NBDjp/icPm/Ndv5C46ITz/tWHKpOttSX5pir5z1/o5vUzH2waBaKti/ioJT24rr5cPurgt49DnOXPF+F88TPqE6xWSN1kC6N/C+N8Iy0o/FL49LZZQzdGBRy5lTLXN5vUUTMj6BBDgSBcgNFaSl/SYv3wkkTSTLwluLUldp93wjfc7VWP63FQ3jh5OjHpgsDXIDMu083J69d7+aMMt/8rsxcPtTH+cvc5XxS2JnUS/guVK+b85V5J1rfQeo3o/w2En+P4o0k3oN4FYk35W5tOth90wzcheMi5Lfh9SL0f43ri0ZF/Q4R9rMT6yP5WE+vCPWj8P5IPtbvJvFr+HxIf7xfj6g6X1F1/iK+eVN5nffeVD5z5D1KnoYsdS+x/1b/MMa49nSEc+7fqYuba0Q4M3ZSe0E5ximDSV9dkTMQ3o16Y7wxbEHApmRfhFd2nV2UPYxx8LkuvjLXD2GsxR9hQ0NRwvJyjD1H6JNCZADCXX77c0pdGOOzmYnw0/2BDwOHMX6gO1WzPXcWwkUlrW2OoECEHVGhfS/LMM7qz9foI2cjLFzyGHkXxntXxAafSJqDzkFhWLW7gYNhgYNhgYNhgYNhG2QOhoU4GBY4GBY4GBY4GBY4GBY4GBY4GJb0kw0LHAwLHAzboKjfQeJgWKWeXsLBsEr9bsLBsMr9ekTV+Yqq8/9v2FEMS6ufavVHB72u09kljIYaY3zfNT1k/u1Cs3olvMyV8REjS7lOw28RUo4nCPaQCHYxI+Noe0xaotWekJEifx0XM5aMtANWG1KmG6MyxeyWOjvMakVqpX/Pg6HhR4hgYiwHraleEaGMYcNd52X32xNrMj8eHfzUesPpLlm1raY7NlReXCF9AWnvz6SHTJqmyRfyzwEeQSukiYlygAZgGq8bP1o3aQIPeBLACVrp5mq9l36sjJFaDKBFsR/dv+zHMKKGDyWrmwCL9AB8IBlmTDqKdCQ9aLw3sIJJCwW1MKMBXWBkEwXx32RC9O4="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 4",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 9166,
+            "data": "eJy9WXtsFEUYn929XtujpVD6Btq7KypWioVWfF3sKiDGqKAFxQCRphREoMerRuSZaMSEBAsSgxgrJD7wLyJF0eTCLRARH+VRGxQhhggYDUYI8n4Ed3bn+3ZvZqfXANdJe/d9830z8/t+M/fNzG5g7NzGpuDIR+tGPjpqdHB8dG50dnTGouDzNUOCgxvuDtrW+gUN9dMaA09FG+oXzow2LQhWBxRilTO1hCsXb9ByOp5YK/p5F8cPBog39k5buqp+Zczq98a7Mbu+0Jize1bd/s9XR3aX7zngy+qsPVGnDok3/Bu/TN2+2xiZd6y99dSUNZGTrH6X7Rf/x+rns4iqsFFUZzQysnn+q43Dpy0I1lRBiIRcOtt3wOJ9h2oFiB2h6uVLDod1LgaMXSmqHDX+aqjYuNUeMg3iTVccHPQkDsXG/WM+2bbscp4hYAAHX8ONZ4tKOmolDoChJZIEg9Sh2OAMOISaaAgZvAMrK6B+w/u0hHVJ+OIU6EnClxJYm2wK0EHnCIzfdHTMrxvRgSCNznuBeYCXOoDYZ9zetKHFF+P8EOmEaKTYFArNf763CVsLm/47Afqx2M+xHZuOv9KL6Wdia5568PSPbdlMPxB58mhbZNu1HLT7RxSO3hfui/Y/lnbOemxMLva/69s1a7+a1Q/11uyx31S05IF/bNmErGOt2/LRPunD7/39Dheg/tDJtypXXi9Ef1gtoJ9bqCyOPl6C+iELf3+IJ9LmW7L3hXcGYH92PANRb1p3IV//tRT1Z6z4ylDPW/v1sHUtQdTteEOonzvcPDHjS9D/ih234g8jH2/oO17bsTmM/vx049I05U7GvYI4sy35acY5ldMY31Q+zrim8k7GM5U/YhxTGfil8mTGreLiVUEMxZZ8gfGpIJ7+lryV8ai4OKRylPHn4Cyz5ALGm4M5ZMnAl4M/bMnAC+XhNv4mqqZrc8JHTokpE4SPr86bUr/9YHcT/81gkO4tIGTZaSmeBMPmSBIMHg5EAg4kzHwsXxvMIS5r2P4TLaVO5usYvHPa4YktD3KOcQSf1IEkhh+/aWyw51hnhAXB4VUB1YZ7TdZEUi92LdFX2F/leo8NpOSwLP9S5ebJT5/vZKetcsO7A5PF6VbprZNUI7OFPvqI36/UvPhmZwym7beHl09v3fhn7e7V2o6N59dH4kxXoQFJETJYDymnwB7ITHYwUOtz65vWje2IgaGdhbzfpiDW3lMU2F+hHqQA1idHgSEbSE2jn/qWCEkxMkwnHwxrntr2xQ+xaqsUGXzDK5Pyqu/8dFMMahL1M0KegoHsL1VXL+0bNMW/8mqKc0Gpw/WYguP7d686wBCWGrKBeihLlUIuIMbUxpaL268diLFtwzhiL/x4O/shGEyHyTFIipDhvgUUcPlT38uQHGVZ6mBPIYMsNS46e9GMaFP1qGBVgMljm8bPn1nfNKN5NrvWVwXqmudPr28wd7dh5u6Wk3Div/3Q7K9yXUuybrr77CCe2DHfrlwvtQ4Vf9dqdkXqtwaNDYibl/3tnO9v14BakgR8yxRCmstnEaV8ccCAaaR7iG96IJandVs182vPLPtSna3C1CclbhUSA5Zn1x1JB5QuEiGdBMbXvVw/10wn940IpD+xJbbh7C+vP8KlSLYzl+v0yqKYfxUyT9dhlHn6wVOxKhILXCHwQZ+nkSZgVWL0YTPHQ7HrHgD1fiYkYlG5nuAOrGouLILR5xqJN3aBBSAoAMphENJC9xiEFcmulHH2VEnX6I/QT/8ViYeIpcaTFx8XHVzS1HQPXtCYQegzJm+jw4vm5oVW1ghY0phJGQGm+6BNNQjDwQQ1FT6CIThD2MttmMC4rYvXFG/GIbtpCZdUU880PwKUcU3igYxjlPcSL8b9MlJ7dUkqWGDC1CyXwrsj4/cKWJBxoJUMBaESnIeKRGs80UMEomWXITGNcJ4R587gNSXpJLFgpsg2lTSZsTexfyFeRh82czzY5FWAercQn6330fdsGv3e20YH++mGdG/UGdzY8Cxay6Gd0KHTJB4ilrsAS8IImZ7RmVmrr5SXYlfouJByXQrvjgvprq6xBBLauTJoPxcWwZhHnBkQ06t0jmBqFCDIWdSDwfVOEO4AZ6hRBkErZ3U7bLHVXQ4+OPvXrbdUbRHxnus1+71Ye3gNAM/qtXyzsoAG5Zd4iFGGPBnP4njDNFLoQSoai4j1fsDT6MPUlO5mnIIJCViAcYKMB8GnDASoIR6M+3nGSwXG4Vot3na9GM8miWUIexKs0TchJZSTdIkHMo5RDgAsCSP0lpHavwtSVdpXhsTow2ZOtmC0DhCwIOP9wVQCAtSQMpHodJ7oYoFoONV1j+gc1h6epMPjbm0gsWfRnyHxQKIxuEJPovvIuCzrgks1aFZmSomGZpk80YUCFiS6AEz5IEANKRGJzuCJzhOIZhXCUxJvovsy98TXBebVkq7TMCU6U+KBRGNwuZ5E58q4LO+SS7BA0lcHuRTpUSRXwIJEQ6Q48xg7yReJzuSJzpESzZ35dG+i+zF3fHMBWzXdO+i24VclHuLtI9uT6DySWHAHpLupKjH60IJED3YpvDsSnS1gQaLhlE3wlA3bCO5YuLG4GHddcGzGA0LPvfganEtXPwGuHzwk4RnPaV4pDHGH2KGP7xA2crzXVGjQvApc7wGfMAgDQSgCAZYEJn1c9LhJ4uWsQoUbD/BUYVVQ+/+uztN/"
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 5",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 5014,
+            "data": "eJy9WE1oE0EUnt1NUrv2z5qq9aduVVCDgjbixWC2tKKgUCFBvCjG2FaxJrWxgqLozYMiiBcRkZ78QUQQ8RTcYMU/LBUVRLwo/oBYpIgexEPdv/c2M7PTtLXtw7C7875575vvvdlZq7Z1t2e0luZES3PrJi2Z7c52ZTuPaTvWrdJWpFdqjjeVS6f2tavbsunUkQPZTE6LqhKhbNign0nBHY+TcZmHlyBwe1Xw5NnUmfyIbRfzzvjcwqH+g4nBm+dj/UsfvwxUvIl/TsirjPQP448Fe9IXO/xh4Or3XRdiX9zxhw7OGLLjXI/JkptF9rKRlt6eo+1N+3JaU5MqzVvdmvzbWF5oDo8cX7b8fZyjCICnTVHTXosBzuO9PLNYAwD6GAGeA+5kUkJH107D+MALyxbqGPn5hlMdV/vus6njSL4EoF6/Ruszbm64qKhtdcCtviCaiOR3RinlMbVUKnXpCP7Ke5GY4ooBOp37P2rnXMP6VEVu0Estyigli2HvoJy2dq2KJK50WPZVWHYyqvGro80kvTn+YMWtR4N5mAA9/uu88qDv96XYbbuDv8aHnKsh+2cQZebsNMOMkxU3WWXunXGn+nE+SUkQLgw6zPIDLrOBcTKbsGawxTBRcvTiTFgC5xKevkSoNQ0M60yiUptk8plNUyJrI8z5NNh/9iUjQYMuSrQ923WsM5uJtmprVPe+LZPsOZDKdPZ2uWf9GjXR29ORSpuber2qiCIx46X60xDNh53TYr9mvsUna0MIEzpmajfGRBMuEko31RuhbnqlC+sSGZNNfGVcR6rJxP5Ut9mR0XVq2ZY7+cs/3x7fCM1PHzdW80tEMv9FQoCU7AHa4GMGPwt9nZamssAZwGkewk20BB7hJuKxFpxd/qwhsvtJiqVTrO4KmL+QJEDY8UgxFw24UBkU0dKDRKyLt3SYLoeKHlg46qJxXIKuS2qESYsB0wA3MBIJEGSOOSSnsosAg0LD8bCVOYpRaETu3vNx/bm9T7Ak7plZ8C9JwM20eWlb9O6RZ/kb7tewUmYOzjB/IRECS7IAuM8H1lSGICVfuf6qMXrqxLslulxOnKL7OQPowZKoRQ8sHEsyn+PCKhhjPmZ0f11CTCZspJk+rNFZYQ4GBU5vSYDgFZzrq2AZoQ0iy5VFXDhnFZWJdo7CBShIQAqbmtRjGMDgyBy4qYNZXnd7DN3uDgOG625Cmag2M1w/85+fuFJtXmrMXygoQPCrrAUuVIZy4qebWeBZRCSqVWDwQPPItUUPLBx7tpbjgorPgkk1gIERCRSXfBQvKqqjeDVguOOGoiY8blQi0GM2Ge1EkVk9wmQMelQCd7ihucykZg8b7p8vDMUSwlIlJAsQWH3MgAcaKl4B0zANvMoxcZHQRUelI7TKBWzgRubxcRQ2DrQ4KWOnSxVcwBo+YIgJiG9hfOFHFJi+EFyz4aYKJuM+gHh4wEZkODRBg4g9YPn/AaU5ofQ="
+          }
+        },
+        {
+          "name": "Roller 39 mm for slot 8 6",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 5014,
+            "data": "eJy9WGtoFFcUvjOzu0nGvIxrTWwbJ1pos03AZMU/XbqjSaHQQlp2+/hT6HbzaGzcTbNGqlg0v0ppEUr/lBYk9E8pFLQipZTBWSooBaWtCkWKL3yA+Aqi4APUuTNzzs69d242Rs0lw8y957vnfPc7586drD4wPlQw+tZl+tb1v2Zki+PFseLIFuPdNV3GS/lOw7PmSvnc4JD+ZjGf2zRaLJSMpK4Qps2k2T4xl234dU808iOOv3/8h3eu3r1uv3yy4eZU6zEL+mD38Xbz2/37ro3uTfkBZuyhxujnX+W+sB647VvLh5c3Hvgk8/fPO1MHVh38J1J/PH0+o3bZ+Wv2HQo7NJ369MyRXZc/+CZ1wR//08PZV1w/P6VUGoFeqn+nrW9yYvNQ72DJ6O3Vldbu/uy9jrryvviDrS+8+H+aXyoCNiRpOyYHeN3fU5xoNgDMOQIqBnhSSWgT8rEDxo8cpm2FiZ7bN54+vPn2Hot3gOSrANrMEVafR+aGi3JlTC4Fbm1l2UQkf7+XUR5DK9VCV/cQrnzFE5dcOcBkYz9G7rx73HxKnncYZrVF2dVksd0dVDJ6enQk8cYwbRelaSezNnF17BIc0utrOzsvffmvBROgxvfv1PZP3/oudeqV7cO7pi+m//DuthoeQRZZjMkxE2TFTdZQOmHvbjpoTTESxMtXPGbWbz6zc4/IbN6awRbDQFOzJ2feEni3+MIFQq1ZYNzkAlXbJE+e2cIEohvhzv1fBt9LHmUlcAyyQG8Vx7aMFAvJfmO17j8PFLITo7nCyOSYf9av1jOTE8O5vLOp1+qazBM3Xq0+bdl82Dl3u+hr5lL6SW0IaUC3Ue3mGGjeSULpnvZG6OleSOnoziNzavNfmVCRejbzcW7cqcjkGr3m9d3W9zf+2/oqFP/6oL5u8StEcf4SMUAq7gDb4GMGPwtDjVRTVWKM4LQKwg+0ErrwkEDWsrMrnDV4LnufXJg6jVZXxLliigTh+iNBLgZwYSJosqVHiVyXytJhuhoLdHg46mIIXKK+SemASSsA0w4PMJKIEGSOMRQvs88DBoWG4+Ez7ihGoRGZ/fDs2q8/OoQp8c/McnhKIn6k7lUDyb2b/rLga1ircQZrnSsmQ2BKngXuy4E1EyHKyFdnHu1Ibt92YqWp1hEv6WHGCFowJXqgw8MxJcsFLryCKe5jxgzXJcZFwkJaFMIajfXOYFRirCwJEKKCy0IVrCFsA89qQ4CLYGxkIrHGWbgABQVIYVGTNnQDGBx5Bh6WwqxKdVcY+tUdB4xQ3YRpstzU+nbun5+01uTcmp0rFpUgxFW2ABcmQh0J081J8GIiE5UmGCxQPGpLoMPDsWZbBC6o+GKY1AwYGFFAcSVE8UBSPcWbACMcNww16XGjE4keS8hsJ4rK6xEnc9CjAbjDA8tlETN7xt7m/Xxha1QIqkpMlSAw+xgBDzRUvB6mYRh4lWPggNCBo9ITWhcctgsjraIfjfcDJU5q+OlKveCwWXQY4xziWxhf+AkNpj8HpiXw0AiTcR+APzxgEyocmqBBwh2g9ofuMb2p"
+          }
+        }
+      ],
+      "source": "Motedis_193_8.stp"
+    },
+    {
+      "uid": "F2",
+      "name": "mount:bore",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "4309.010.039"
+    },
+    {
+      "uid": "F1.b1",
+      "name": "Roller 39 mm for slot 8 1"
+    },
+    {
+      "uid": "F1.b2",
+      "name": "Roller 39 mm for slot 8 2"
+    },
+    {
+      "uid": "F1.b3",
+      "name": "Roller 39 mm for slot 8 3"
+    },
+    {
+      "uid": "F1.b4",
+      "name": "Roller 39 mm for slot 8 7"
+    },
+    {
+      "uid": "F1.b5",
+      "name": "Roller 39 mm for slot 8 8"
+    },
+    {
+      "uid": "F1.b6",
+      "name": "Roller 39 mm for slot 8 9"
+    },
+    {
+      "uid": "F1.b7",
+      "name": "Roller 39 mm for slot 8 10"
+    },
+    {
+      "uid": "F1.b8",
+      "name": "Roller 39 mm for slot 8 11"
+    },
+    {
+      "uid": "F1.b9",
+      "name": "Roller 39 mm for slot 8 12"
+    },
+    {
+      "uid": "F1.b10",
+      "name": "Roller 39 mm for slot 8 13"
+    },
+    {
+      "uid": "F1.b11",
+      "name": "Roller 39 mm for slot 8 14"
+    },
+    {
+      "uid": "F1.b12",
+      "name": "Roller 39 mm for slot 8 15"
+    },
+    {
+      "uid": "F1.b13",
+      "name": "Roller 39 mm for slot 8 4"
+    },
+    {
+      "uid": "F1.b14",
+      "name": "Roller 39 mm for slot 8 5"
+    },
+    {
+      "uid": "F1.b15",
+      "name": "Roller 39 mm for slot 8 6"
+    },
+    {
+      "uid": "F1.b16",
+      "name": "Roller 39 mm for slot 8 16"
+    },
+    {
+      "uid": "F1.b17",
+      "name": "Roller 39 mm for slot 8 17"
+    },
+    {
+      "uid": "F1.b18",
+      "name": "Roller 39 mm for slot 8 18"
+    },
+    {
+      "uid": "F1.b19",
+      "name": "Roller 39 mm for slot 8 19"
+    },
+    {
+      "uid": "F1.b20",
+      "name": "Roller 39 mm for slot 8 20"
+    },
+    {
+      "uid": "F1.b21",
+      "name": "Roller 39 mm for slot 8 21"
+    },
+    {
+      "uid": "F1.b22",
+      "name": "Roller 39 mm for slot 8 22"
+    },
+    {
+      "uid": "F1.b23",
+      "name": "Roller 39 mm for slot 8 23"
+    },
+    {
+      "uid": "F1.b24",
+      "name": "Roller 39 mm for slot 8 24"
+    },
+    {
+      "uid": "F1.b25",
+      "name": "Roller 39 mm for slot 8 25"
+    },
+    {
+      "uid": "F1.b26",
+      "name": "Roller 39 mm for slot 8 26"
+    },
+    {
+      "uid": "F1.b27",
+      "name": "Roller 39 mm for slot 8 27"
+    },
+    {
+      "uid": "F1.b28",
+      "name": "Roller 39 mm for slot 8 28"
+    },
+    {
+      "uid": "F1.b29",
+      "name": "Roller 39 mm for slot 8 29"
+    }
+  ]
+}

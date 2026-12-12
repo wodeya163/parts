@@ -1,0 +1,83 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Base1",
+      "type": "base",
+      "bodies": [
+        {
+          "name": "Motedis-LP45107SB",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 15524,
+            "data": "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"
+          }
+        }
+      ],
+      "source": "Motedis_LP45107.stp"
+    },
+    {
+      "uid": "F2",
+      "name": "mount:mount_a",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "origin": [
+          19.5,
+          64.5,
+          0.0
+        ],
+        "x_axis": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "uid": "F3",
+      "name": "mount:mount_b",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "origin": [
+          64.5,
+          19.5,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Motedis-LP45107SB"
+    }
+  ]
+}

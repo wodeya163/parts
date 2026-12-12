@@ -1,0 +1,61 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Base1",
+      "type": "base",
+      "bodies": [
+        {
+          "name": "Motedis_Roller_with_round_grinding_14mm",
+          "color": [
+            0.94902,
+            0.92549,
+            0.933333
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 15527,
+            "data": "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"
+          }
+        }
+      ],
+      "source": "Motedis_Roller_with_round_grinding_14mm.stp"
+    },
+    {
+      "uid": "F2",
+      "name": "mount:bore",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "origin": [
+          -27.31,
+          -19.81,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Motedis_Roller_with_round_grinding_14mm"
+    }
+  ]
+}

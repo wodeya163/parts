@@ -1,0 +1,106 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "Thread",
+      "expression": "'M5'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    }
+  ],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Base1",
+      "type": "base",
+      "bodies": [
+        {
+          "name": "Motedis_SLOTONMX",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 11883,
+            "data": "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"
+          }
+        }
+      ],
+      "source": "Motedis_SLOTONM6.stp"
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Motedis_SLOTONMX",
+      "appearance": "zinc_plated"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "zinc_plated",
+      "name": "Steel - Zinc plated",
+      "base_color": [
+        0.74,
+        0.76,
+        0.79
+      ],
+      "metalness": 1.0,
+      "roughness": 0.27,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    }
+  ],
+  "configurations": {
+    "options": [
+      "Thread"
+    ],
+    "closed": true,
+    "parameters": [],
+    "default": "M5",
+    "rows": [
+      {
+        "name": "M5",
+        "values": {
+          "Thread": "'M5'"
+        },
+        "part_number": "SLOTONM5",
+        "supplier_url": "https://www.motedis.com/en/Square-nut-type-O-M5"
+      },
+      {
+        "name": "M6",
+        "values": {
+          "Thread": "'M6'"
+        },
+        "part_number": "SLOTONM6"
+      },
+      {
+        "name": "M8",
+        "values": {
+          "Thread": "'M8'"
+        },
+        "part_number": "SLOTONM8",
+        "supplier_url": "https://www.motedis.com/en/Square-nut-type-O-M8"
+      }
+    ]
+  }
+}

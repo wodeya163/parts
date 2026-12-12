@@ -1,0 +1,583 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Base1",
+      "type": "base",
+      "bodies": [
+        {
+          "name": "4309.008.047",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 10293,
+            "data": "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"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 1",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 6805,
+            "data": "eJy9WN9rHEUcn7293CXbpG0uSZNeY3qJ0abXRNKmFMHQ25IIPggVEnzx6UjTWAh3ITGFFrF9EcSC9FErSP+B4qvQw11Q6YMNiIpSffBNUXywgg9FUHdv5zOzO7Pf3ewRM+THzsx3vvP5fubz/e7cWRc3VhuVhQtLCxcWX6wsNzea6821a5VXz05XplZOVoLZ+tZK/dKq9XJzpf7GlWZjq3LaMlhs+8MhxmvZxhlb2N68unrm0lZl7oxljMwsLv893mNTTmDgphgctd8d/Pf65IkfayrcHLWSGHfm2m3AhmeXWijAz7ZXfKNtbaRtne7h6/G5G28+mrCD7ifzqieFwBiDqAcZJp52y89NjCv89IB5h4rO3Xnot5JNGihnl8qP7iHo3m4pQTgKP6kGcgJPmfkJoh2x008fR6PwI08/VYG79ECmj5OWgI6aX466Reb8EvzsVe4ngI8XvzRo1yKv6p1D2Su57/xy9clvP3zWuvOB3wz78xduXP7o7s/Og/fMT+/+9X7ru6BfI+LO29ReQM0SmyQWeaZtBGSEAy1JeLsZ/a/Ol/ZvIwOhffXtWxsPZr7gSZl373Fu73Ouf+fcU1y7e4UsjWuXxW+U+VCDlp3rDjcq2wbS7fzUkw/HX/sSXNs7nNtHAdfzOx3qOjPXAJSV6w7lVt6/jXgNKbtvDxkD/9x7iBri/sS5fcy5vt+hrjOrQHkXlWxUN76RTTlAKDZCSVlQe6W5fm2t2ZhbrMxa/PliY3nzSr2xtr3OL5ez1tL25uX6ildxn7dM1cf/VW162y+JX2vE+3jvhN3pG8FhiU2PyIw3TJXNrjdCOXw8nUydm+xo99RREdnEBpkjQiIMcTHs01mVbUrmbrKD7MXnNI9Myzlreen1+oaXc2fPWcWXPm7d+fP76+eDVfptx//QYng/VWHJteAq72ppWYCl0R6Itlv8Zm/6Ez7pBcqi7c8feI5PGDP8IboDTg53P1zxcj7TBjGZFzNYnsuHOqo5j42xGQ2LyiAq6rzGYAS1qeyEW3WuKwa1mCwwmRrqpAxJSkxlsBrLYJ5FGzznikz/zComu5mepphMwAIIBkBVu0DuNExPwUaMnMTDFFblmQhBbhHI7QRsqLNpyZwj1K3dRONPsYvvFP0s5EXd4/2xvN9CnrAQfDyD7iRQR3YoMBbDsCeFAz4sYjIvZgAw1xvqqOZC3ZPJWIoUlr4ELLmDjNJJGGhEJ0aYFzxInTwN0wnYiJFxGEt5SGBcHhXYKPKQd5vk1O1mRKSHvA55Xoe9TpGkAcuKKg1j6I5pqKmLfDzqHr7+lirVfu9PyUdeICyEVAWWUWCJ7GAxIvSBBF5k6KIQDzL96qRJdVTDAnkYT2HRMdiU8YCRkDwkMC6Po7DR5HE7kMc8XT24pXbfjz+SA7FBeqV1yOt0U5NHGCUkv+5iWURI/r9hdI8gvgiWXsWTOLzhEBZtciS0k/4+IrEAgjGscc1F7SqiduMZ7GPRJm4X/iH6p17oJix0LAOxvBxUohO3i2MxvMjbBWZE/R0NdcjbxYCGRYh6CFODiKSEkX48YCSkbhk+V/fh2CgP8VF8rYqvD00/l/y0L5iEhf5e1+s1ODRQnQWrBt7rRsx73VSx98ViR0QckcsROuZxFtT6QpGw0HNjTMMO3pngXWQt6ozI4xD2oord0jyXtZFTup+c6kccaFFb3q+NTOgOuxSH4gojboFVE5p7FlPHsWYEDxCMqBsM7xdRz8UVt5rDbRDRVNsD/u9/lLak/A=="
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 2",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 8251,
+            "data": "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"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVe9LE2Ecv9vWlke9Sc1paacvQkeCNYNmo51pFmRZOA3SyjF1/hi74VTQzHxV9EZbBEFQov2yF9EPLQikyygwisAf0NRelOKifOFYMbKU2j3PfZ+6myv/gL7s2Odz35/P83zujilyV7nYvNzivNz8PayVd/NO3tHClmZvYdPtGSz22jx2W2UVU8jbbY21vMvDGhmaQhawUCuy33FGZClctLjFn2GzdJuiNqhGpueiNVjpICqxg3ippH/R8poamqu2VXrYbIYeTTWebptI4/SZ+dYfqQtSYkCAAjqKUlOJYZAQvnBQDAkGPnHLnaM+8Y3wY1deamMnQoT3rC16bDj/1ZIkcf+p8frde4OWeIkffNdvHlictyRK3Df4pGembo7wMlTPb0mQ+AzKnyb1x1H8FPF/QP5R4v+E+DPiH+s6PFbjv24G7sN+AeKncL4A/d/g+kK8rP60AOs5iucj8XieOQHqF+L1kXg8f5D4u/H+kP54vSFBsb+CYv8FfHjrOE34bIZeeC88qo/lxEO+Vxu4EVjCGNeOQ7jz/p3XlWnxCLeXrHl/dQBj50LdF1/BeoTLUW+M9+emJx2oT0A4Z/ZM5tkljDPOzXJDXXqE8SyJCOtGeh3bBzAONdIn+YIkhGf1FZ23fRjjvdmA8POK5IfJSxg/0LQNH+naiHBv3+SUNzUZYW+haf5VP8YdgUsqbUEKwvzFUDznw/j4jpKM1rpNaB9kglWqGzgIFjgIFjgIFjgIdkTiIFjwg2CBg2CBg2CBg2CBg2CBg2CBg2BJP0mwwEGwwEGwI7L608QPgpXPM0c4CFY+f5BwEKx8vSFBsb+CYv//C3YZwdLKp1r5Dkevaw+7lVFRUex7WZxx880eszITXuZyf4R1yPNU3CHe2eLgXcZ8NouRcJHL2lBrczmanNLXMYspbmqottnRZJoolSmmXOzsNSsnUk769zgwFRcxBGMtrrG5w0OYGN2+u4OXg29bd7V/bF74PHltMNi3s3TYX2KSkp+KX0A6/DNoIZKmafKF/NNAIyhDvBEjOWgAhn9145brJt7ABk8CKEEtHq46fGmjRUTOooNZZOvRrGQ9uogaqyhputWQpAWwCoLhjkFDkY6kB43XBlIwqKGgGu6oYC4QsoEC/y+Lr7eV"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVdtLFFEYn9ldd3Owh1LzUtZoILokWCqkSTumWZFl4SVQKxfvF3ZMXUMz86noRdsIhKJCuxkUXbQgkEajwCgKL9CqPdSKG7YPLpssWQntnDPfqZl10z+gjx329zvf9Zz5zQyTXVdmYtPTctLTMnazuXwdX8tXNLP5iVvYmJJYFnuNDSXG0jImiy8xNlbxpgY2gaEpZE4DtYz1zHddOTk9aygrMGs2v7cZglQngu6ZQjnwS+sCxDmikwL2Da4Z9NmgHNmfAisdRBmnEjuIl0r6Fy3dXN9Utq20gU1k6NHIhDOtE1FcaFxG7s/IBSnRKUABHUWpqTAPCPFcOMifBAOfuFOXoj7+nfCjV19rAyfchHevzn6mvzBvCJe4/fR4za49LkOwxA9+7Evt/zVnCJO4deB593S1g/BCVM9uCJH4NMq3kfrjKH6K+D8j/yjxzyL+gvjHOg+PVdpvpgK3Yr8A8VM4X4D+73B9IVhW3ybAfgrwfCQez+MQoH4W3h+Jx/O7iP86Ph/SH+/XLSjOV1Ccv4Bv3lpO47k3Q68sF5/WBHLiTX5Y5bzlXMQY1w5CuOPR/belUcEIt+UFfLrWj3HtQvU3a+Y6hItQb4z3p8WEH6gJQThl5mzcuUWMY8/PcEOdoQjjWcIQ1o30VCT1Y+xupE/xmeEIz4QWd9y1YozPZj3CL4sjnkQsYvxY0zp8pHMDwj29k1OWyAiELVnJc2/6MG53dqm0mRsR5i+5gzkrxse258W2VG9C5yATrFLdwEGwwEGwwEGwwEGwIxIHwYIfBAscBAscBAscBAscBAscBAscBEv6SYIFDoIFDoIdkdW3ET8IVj6Pg3AQrHx+F+EgWPl+3YLifAXF+f8X7BKCpZVPtfIdjl7XDexWRkX5sB+FQQnRt7tTlZnwMpf7vaxdnqfiDvG1zRW8KSGDjWcknG3Kra8ymirMtdLXMZ7JMdeXG0vQZBoflSmmSOxsSVVOpJz033FgKs5rCCY3p9JY5xkimdHtfTBw2fWhZWfbl6aFr5M3Bly9O/KH7XnJUvKg+AWkPT+9FiJpmiZfyL8NNIIyxAV/yUED0C/XjVuqm7iADZ4EUIJavLlqz6X1FeE9iw5mke1Hs5L96Lxq+FHSdKsgSQvAD4JhRa+hSEfSg8Z7Ayno1VBQDSsqmAuErKfA/xsKxcR7"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVWtLFFEYntldd3WoPqTmJa1RInTJsjRKk3ZMsyDLwkuQVi7eL+wsrgqamZ+KvmgbQRBUaDcLumpRII1GhVJIXqBV+1ArbpiQy1ZLVkI758x7aGbd7Af0ssM+z3mv58wzM0yWucTEpqVmp6Wm72RzeDNfzZc1sHmJ69iYolgWe42WImNxCZPJFxlrK3iThU1gaAqZ00AtYtHTG7bMvhwx+OemBy7jPxsG3tz5tuaWigO/tC5AXP3kevvg44henw1KkYVy8tXFB1HGqcQO4qWS/kVLq6upL9lUbGETGXo4KuFE01g0FxqXnvMzak5KdApQQEdRairMA0I8Fw4KIMHAx26Yk9VHvxN++OKANnDMTXj70qwn+jNfDeESdxwfrdqxy2UIlvi+d10p3b9mDWESt/U8bZ+snCE8H9VzGEIkPony7aT+KIqfIP4PyD9M/NOIPyP+kbYDI+WOqynAbdgvQPwEzheg/yCuLwTL6tsF2M8hPB+Jx/PMCFA/E++PxOP5XcR/GZ8P6Y/36xYU5ysozl/AN285p/Hcm74X1rOPqgI58Sbfq3Bec85jjGsHIdx6//br4uhghJtzl7y/1I1x9VzlF1vGCoQLUG+M96TGhO+tCkE4eepk3Kl5jGNPT3F9baEI41nCENYNdZRt7sbYXUsf4zPCEZ4KLWy9acMYn81KhJ8XRj6MnMf4gaap/2BbBMIdneMT1qhIhK2ZSbOvujBucZ5XaTNWIcyfcwdzNoyPbM2Nbaxcjc5BJliluoGDYIGDYIGDYIGDYIckDoIFPwgWOAgWOAgWOAgWOAgWOAgWOAiW9JMECxwECxwEOySrbyd+EKx8nhnCQbDy+V2Eg2Dl+3ULivMVFOf/X7ALCJZWPtXKdzh6XVvYjYyK8mE/8oMS1l5vT1Fmwstc7veyFnmeitvPVzeU8aaEdDaekXCWKaemwmgqq6uWvo7xTHZdTamxCE2m8VGZYgrEztYU5UTKSf8eB6bivIZgcrLLjWbPEEmMbvfdnguut43bmz/Wz30av9Lj6tyW1+/ITZKSe8UvIO356bUQSdM0+UL+aaARlCEuBEgOGoB+sW7cQt3EBWzwJIAS1OLNVXsura8I71l0MItsP5p/2Y/Oq4YfJU3nD0laAH4QDCt6DUU6kh403htIQa+GgmpYUcFcIGQ9Bf7fv5HEWw=="
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVf1LE2Ecv9vWlkf1Q2q+pHVKhI4sS6M0aWeaBVkaToO0cvj+wk6cCpqZPxX9oi2CIKhQe7GgVy0KpNOoMAphKjS1H2riwoQcq0ZWQrvnue9Dd3PZH9CXHft8nu/r89zn7pismhIzm5aak5aavps18jV8NV/WyOYlbmBjimJZ7DVZikzFJUwmX2Sqq+DNFjaBoSlkLgO1iHVNb9o2+3JEcBvTA1fwnw3Ztjvf1t1S9YNfWhcgrnByo2PocUS/3walyEI5+erigyjjVGIH8VJJ/6Kl1dc2lGwptrCJDD0clXCyeSyaC41LN/6MmpMSXQIU0FGUmgrzghDvhYMCSDDwsRs1yepj3wk/cumVNnDMQ3jH8qwn+rNfDeESd54Yrdq1x20IlviBdz0pvb9mDWESt/c97ZisnCE8H9VzGkIkPonyHaT+KIqfIP4PyD9M/NOIPyP+kfaDI+XOqynA7dgvQPwEzheg/xCuLwTL6jsE2M9hPB+Jx/PMCFA/E++PxOP53cR/BZ8P6Y/36xEU5ysozl/AN28lp/Hem4EX1nOPqgI58Sbfq3Bdc81jjGsHIdx2//ab4uhghFtyl72/3Itx9VzlF3vGKoQLUG+M96XGhO+vCkE4eepU3Ol5jGPPTHED7aEI41nCENbZOsu29mLsqaOP8xnhCE+FFrbdtGOMz2Y1ws8LIx9GzmP8QNM8eKg9AuHO7vEJa1QkwtbMpNnXPRi3ui6otBlrEObPe4I5O8ZHt+fGNlWuRecgE6xS3cBBsMBBsMBBsMBBsDaJg2DBD4IFDoIFDoIFDoIFDoIFDoIFDoIl/STBAgfBAgfB2mT1HcQPgpXPM0M4CFY+v5twEKx8vx5Bcb6C4vz/C3YBwdLKp1r5Dkevawu7mVFRfuxHflDC+usdKcpMeJnL/T7WKs9Tcdl8dWMZb05IZ+MZCWeZjbUVJnNZfbX0dYxncuprS01FaDKNn8oUUyB2tqYoJ1JO+vc4MBXnMwRjzCk31XiHSGJ0e+/2XXS/bdrZ8rFh7tN4V5+7e0feoDM3SUruF7+AtPen10IkTdPkC/mngUZQhrgQIDloAPrFunELdRMXsMGTAEpQizdX7b20/iJ8Z9HBLLL9aP5lPzqfGksoabqlkKQFsASCYUWvoUhH0oPGewMp6NVQUA0rKpgLhKynwP8bWXXIIQ=="
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVdtLFFEYn9ldd3Owh1JztazRQHRJsNRKk3ZMsyLLwkugVi7eL+yYt9DMfCp60YxAKCq0m0HRRQsCcdZIMIrCC7RqD7XihvngssmSldDOOfMdmlk3+wP62GF/v/Ndz5nfzDAZ1cVmNiU5MyU5dS+bxVfzVXxpI5sTt4WNLIxisddUW2gqKmbS+UJTXTlvrmVjGZpC5jBSK9jQQue109Ozwo7ces3m9zbjdtWpgAdmvQX80roAcQMR8X4HLGssXhuUINNz8tWVB1HGqcQO4qWS/kVLqa9pKN5WVMvGMfRoWOy55olwTh+dmvUzbFFKdAhQQEdRairYDYLcFw7yJcHAJ+5VJ6pPfif8+PXXWv8JF+FdqzNeGC4tGEMkbj87Xrlnn9MYKPHDH3uT+n7NG4Mlbu0f6JqumCM8D9WzG4MkPo3ybaT+OIqfIv7PyD9K/LOIvyT+sfajY2X220nArdgvQPwUzheg/ztcXwiU1bcJsJ9cPB+Jx/PMCVA/He+PxOP5ncR/E58P6Y/36xIU5ysozl/AN28tp3Hfm8GhjsvPK/058SY/LnfccSxhjGsHINz25OHbovBAhFuy/T7d6MO4arHimzVtHcL5qDfGB5MjQw5VBiGcOHM++sISxlEXZ7jBdj3CeJZghHUj3aXxfRi76ugzfFoIwjP6grb7Vozx2axH+FVB6LPQJYyfapqHj7VvQLi7Z3KqIywU4Y70hPk3vRi3OjpV2rSNCPNXXIGcFeMTO7Ojmio2oXOQCVapbuAgWOAgWOAgWOAg2BGJg2DBD4IFDoIFDoIFDoIFDoIFDoIFDoIl/STBAgfBAgfBjsjq24gfBCufZ45wEKx8fifhIFj5fl2C4nwFxfn/F+wygqWVT7XyHY5e17XsVkZFebEfeQGxEXe7kpSZ8DKX+z2sVZ6n4o7wVY2lvDk2lY1hJJxhzqopN5lL66ukr2MMk1lfU2IqRJNpvFSmmHyxc0eSciLlpH+PA1NxHkMwWZllpmr3EAmMbv+j/qvOD027W740LH6dvNXv7NmVM2zPTpCSLeIXkHb/DFqIpGmafCH/NNAIyhAXfCUHDcCwUjduuW7iAjZ4EkAJavHmqt2X1luE5yw6mEW2H82/7EfnUcOHkqZbBUlaAD4QDCsGDUU6kh403htIwaCGgmpYUcFcIGQDBf7fnSDF2g=="
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVdtLFFEYn9nddnOol9S8lDZKhC4K1hqkbe2YZkGWhZcgtVy8rDd2ll0VNDOfil60jSAIKrSbPUgXLQiWRqPAKAQv0Ko9pOJG+eCyxpKV1M458x2aWbf8A/pw8Peb7zvf9ztnfjvD5NuqrGx2VkF2Vs5BtpC38Q28pYUtTk9hkyqSWZw1OyrMlVVMHl9hbqzlrQ7WwNAUCq+JWlN4he1llpER+y+XAUX8IGSk+0aomxEqU5b6UveFHFCNIppTDFirEFKnEieIl0r6L0Z2k725alelg01n6LEEw/m2yUQuOjWn8EfCsgkUQgMdRampmACICly4KIwUA5+8b8tUn/lGeNmNN9rwST/h3Rvzn+svfzXFStxzbqL+wCGfKVLixz70Gwd+LppiJO52veieq1sgvAT185iiJD6H1s+S/hOofprkZ1B+jOQ/I/6S5Me7TozXeO4YgbtxXoD6abxegPkjuL8QKes/K8B+TmF9pB7rWRCgfx7eH6nH+n0kfwufD5mP9+sXFOcrKM5fwA9vE6cJPJuh184rz+rDOfEhP6r13vWuYIx7RyDc+bjvXWViJMLtRRs+3hzAuGG5bsmduxnhUjQb4yNZSbFH66MQzpy/kHpxBePkS/PcUFc0wlhLDMK60R7L7gGM/Y30WT43FuH56PLOB26M8dlsQfhVedzTuBWMn2jahk92bUW4p3dq2pkQh7AzL2PxbT/GHd5rKm1uPML8VX8k58b49J6i5Na6begcZIZVuhs4GBY4GBY4GBY4GHZU4mBYyINhgYNhgYNhgYNhgYNhgYNhgYNhyTzJsMDBsMDBsKOy/rMkD4aV61kgHAwr1+8jHAwr369fUJyvoDj//4ZdxbC08letfIej17WD3cmoqBDxvSTCsONet1G5El7m8nxQdMjXqbjjfEOLhbcactg0RsL51kJ7rdlqaWqQvo5pTEGTvdpcgZRpQnSmmFJxstOoVKRU+vc6CBUXJIIpLKgx2wIiMhjd4Yeu6773rfvbPzUvf5m67fL17i0e9hRlSIsHxS8gHfjTa6GSpmnyhfwzwCNohXgjTErQAPT/msatNk28gQN+CeAEtfhw1YFLG6oiWIsOtMj2o1nLfnRBPdZRkrr1sEgLYB0Uwx29hiITyQwa7w2soFdDQzXcUYEuMLKegvxvFqTAIg=="
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVf1LE2Ecv9vWlof9UGpOyzoVSkeCpUKatDPNiiwLXwK1cvj+wm45Z2hm/lT0i7YIhCJDezMoetGCQDqNAqMofIGm9kNNnJg/OJaMrIS257nvQ3dz2R/Qlx37fJ7v6/Pc5+6YbFOZkU1Py0lPy9jL5vImvpavaGTzE7exMSWxLPYazCWG0jImiy8x1FfxRjObwNAUMqeeWsEaFzqunZ6aFToLLKroD3Zhhj4VfN+oHQC/uK6HuOitSYEHBtZyfhuUI9Ny0tWVB5HHKbwdvJdC/PdauqWuoWxHqZlNZOiRyIRzzeNRnDYuI/dn5KKY6BSggIailFSYB4R6LhwUQIKBj981pShPfif8+PU36qBxN+Fda7Kf6y4t6MNF7jg7VrNnn0sfIvLDn3pT+37N68NEbut/0TVVPUd4Iarn0IeKfArl20n9MRQ/SfxfkH+E+GcRf0n8o+1HRysdt1KB27BfgPhJnC9A//e4vhAiqW8XYD8FeD4Sj+eZE6B+Ft4ficfzu4j/Bj4f0h/v1y3IzleQnb+Ab946TuW5N4OvrZef1QQhST2qct52LmGMawcj3Pb4wbvSqBCEW/ICP3f2YVy7WP3Nlrke4SLUG+ODaTHhh2pCEU6ZPh93YQnj2IvT3GC7FmE8SxjCmuHuiqQ+jN319Bk+MxzhaW1x2z0bxvhsNiD8qjjiacQSxk9UzUPH2jci3N0zMWmNjEDYmpU8/7YX41Znh0KduQlh/oo7hLNhfGJnXmxT9WZ0DhLBytUNHAQLHAQLHAQLHAQ7LHIQLPhBsMBBsMBBsMBBsMBBsMBBsMBBsKSfKFjgIFjgINhhSX078YNgpfPMEQ6Clc7vIhwEK92vW5CdryA7//+CXUawtPyplr/D0evazG5nFJQf+1EYnLDlTleqPBNe5lK/j7VK8xTcEb62sYI3JmSw8YyIs425dVUGY4WlVvw6xjM5lrpyQwmaTOWnMsUUeTtbU+UTySf9exyYgvMZgsnNqTSYPEMkM5r9D/uvuj427W6ZaVj8OnGz39WzK3/IkZcsJg94v4C056dTQyRN0+QL+aeBRlCGdyFAdNAAdCt145br5l3ABk8CKEHpvblKz6X2F+E7iwZmkexH9S/70fjUWEWJ062GJDWAVRAMKzoVRTqSHjTeG0hBp4SCSlhRwFwgZB0F/t/w9sWm"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVetLU2EYP2dbWx6qD6l5SesoETqyLI3SpB3TLMiy8FKklcPLvIyd4VTQzKQPRV+0RRAEFVqWBV21KJCORoVRSF6gqX2oiesi5Fg1shLa3vc8L50zl/0BPeyw3+99ru97fuccJstcYmLTUrPTUtO3sjm8mTfyhjo2L3EVG1MUy2Kv3lKkLy5hMvkifXU5b7KwCQxNIXPqqDms/cOaDVPPhoSI3PTARfxnYd+rm99WXFf0gF9c10HcsfHV9v4HEZzfBqXIQjnp6tyDyOMU3g7eSyH+ey2tpqq2ZF2xhU1k6MGohKMNI9FcaFx6zs+oaTHRKUABDUUpqTAPCPFcOCiABAMfuWpOVh76TviB88/VgSNuwlsXZj3UnvqqCxe548hw5ZZtLl2wyHe96Uzp+jWlCxO5rftR63jFJOH5qJ5DFyLycZRvJ/WHUfwY8b9D/kHi/4j4Y+IfatkzVOa4nALchv0CxI/hfAH69+P6QrCkvl2A/ezH85F4PM+kAPUz8f5IPJ7fRfwX8fmQ/ni/bkF2voLs/AV88xZzKs+96X1qPX2/MhBJ6na5s905gzGuHYRw850bL4ujgxFuzF3w9kIXxsbpii+2jCUIF6DeGO9IjQnfWRmCcPLE8bgTMxjHnpzgeltCEcazhCGsGWgzrO/C2F1NH+YzwhGeCC1svmbDGJ/NUoSfFEbei5zB+K6qoW9vC34k2jpGx6xRkQhbM5OmXnRi3OQ8q1BnLEOYP+MO5mwYH9yYG1tfsRydg0SwcnUDB8ECB8ECB8ECB8EOiBwEC34QLHAQLHAQLHAQLHAQLHAQLHAQLOknChY4CBY4CHZAUt9O/CBY6TyThINgpfO7CAfBSvfrFmTnK8jO/79gZxEsLX+q5e9w9Lq2sGsZBeXHfuQHJay80poiz4SXudTvY03SPAW3mzfWGXhTQjobz4g4y5RTVa43GWqM4tcxnsmuqSrVF6HJVH4qU0yBt7M1RT6RfNK/x4EpOJ8hmJzsMr3ZM0QSo9l+q/uc63X95sb3tdOfRi91uzo25fU5cpPE5B7vF5D2/LRqiKRpmnwh/zTQCMrwLgSIDhqAdq5u3GzdvAvY4EkAJSi9N1fpudT+Inxn0cAskv2o/mU/Gp8a8yhxuvmQpAYwD4JhRauiSEfSg8Z7AylolVBQCSsKmAuErKXA/xshecYi"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVf1LE2Ecv9vWlkcvkJovZZ0SoSPL0ihN2plmRZaF0yCtHL7r2A2ngmbmT0W/aIsgCCq0NxN61aJAuowKoxCmQlP7IScuUsixamQltD3PfR+6m8v+gL7s2OfzfF+f5z53x2SbS0xselpOelrGTlbPm3kjX1bP5iWtY2OL4ljsNViKDMUlTBZfZKip4E0WNpGhKWQuHTWPLZ3csGX61aBuTJ8RvIT/LHTa7nxb06ngwC+u6yBuz/h6R//jlVzABqXIwjnp6vyDyOMUvg6+SyH++yy9trquZFOxhU1i6IHoxJONwzFceHyG/mf0jJjoEqCAhqKUVIQXhHkvHBREgoEP3zSnKI99J/zIpdfq4GEP4W2Ls59oz37VRYrceWKoascuty5U5Pvfd6V2/5rWRYjc3vO0bbxyivB8VM+pCxP5OMp3kPpDKH6U+MeQf4D4PyH+nPgHWw8OljuvpQK3Y78A8aM4X4D+/bi+ECqp7xBgP4fxfCQezzMlQP0svD8Sj+d3E/8VfD6kP96vR5CdryA7fwHfvGWcyntvel9azz2qCkaSulfhuu6axRjXDkG45f7tt8UxoQg35S76cLkbY+NM5Rd75nKEC1BvjPemxUbuqwpDOGXiVPzpWYzjzkxwva3hCONZIhDW2NrLNndj7Kmhj/OZkQhPhBe23LJjjM9mBcIvCqMeRs1i/EDV2HeoFT8S7R0jo9boKIStWcnTb7owbnZdUKgzVyHMn/eEcnaMj27NjWuoXI3OQSJYubqBg2CBg2CBg2CBg2BtIgfBgh8ECxwECxwECxwECxwECxwECxwES/qJggUOggUOgrVJ6juIHwQrnWeKcBCsdH434SBY6X49gux8Bdn5/xfsHIKl5U+1/B2OXtcWdiOjoALYj/yQxLU32lLlmfAyl/r9rFmap+AO8Mb6Mt6UmMEmMCLONumrKwymslqj+HVMYHJqq0sNRWgyVYDKFFPg62xNlU8kn/TvcWAKzm8IRp9TbjB7h0hmNLvv9lx0v2vY3vSxbmZy5GqPu2NbXp8zN1lMfub7AtLen1YNkTRNky/knwYaQRm+hSDRQQPQzteNm6ubbwEbPAmgBKXv5iq9lzpQhP8sGphFsh/Vv+xH41djASVOtxCS1AAWQDCsaFUU6Uh60HhvIAWtEgoqYUUBc4GQtRT4fwPM2sUc"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVdtLFFEYn9nddnOwh1LzUtZoILokWCqkSTumWZFl4aWLVi7eL+xsrmtoZj4ZvWgbgVBUaDeDoosWBNJoFBhF4QVatYdaccN8cNlkyVJo95z5Ts2sm/4Bfeywv9/5rufMb2aYLGOJgU1LzU5LTd/F5vBGvpovq2fzEjaz0UUxLPbqTUX64hImky/S11bwBhMbz9AUMoeOWsJmZtuvnp6Y0s0fNas2fbAJRxSnAu8bQjjwi+s6iGuJSvTf27ea89mgFNmfAssdRB6n8HTwXArx32Np5pq6kq3FJjaBoYci4s81jkZyIbHpOb8i5sREhwAFNBSlpELdINh94SA/Egx89K4xWXnyB+HHr71RB4y6CO9YlfVce3FWFyZy+9mRqp27nbogkR/41J3SMz+jCxW5tfdFx0TlNOH5qJ5dFyzyCZRvI/VHUPw48X9B/iHin0L8JfEPtx0aLrffSgFuxX4B4sdxvgD93+P6QpCkvk2A/RzD85F4PM+0APUz8f5IPJ7fSfw38PmQ/ni/LkF2voLs/AV889ZwKve96X9tufSsKgBJ6lGF47ZjAWNcOxDh1scP3hVHBiHclOv/+XoPxtVzld+tGWsRLkC9Md6XGh22vyoY4eTJltjzCxjHXJjk+ttCEMazhCKsGewsS+zB2FVLn+EzwhCeDClsvWfFGJ/NOoRfFYY/DV/A+ImqceBw23qEO7vGxi0R4QhbMpNm3nZj3OxoV6gzNiDMX3YFcVaMT2zLjWmo3IjOQSJYubqBg2CBg2CBg2CBg2AHRQ6CBT8IFjgIFjgIFjgIFjgIFjgIFjgIlvQTBQscBAscBDsoqW8jfhCsdJ5pwkGw0vmdhINgpft1CbLzFWTn/1+wiwiWlj/V8nc4el2b2C2MgvJhP/MD46PudKTIM+FlLvV7WbM0T8Ed5Kvry3hDfDobx4g4y5BTU6E3lJmrxa9jHJNtrinVF6HJVD4qU0yBp7MlRT6RfNJ/x4EpOK8hmJzscr3RPUQSo9nzsPeK82PDjqavdXPfxm72Oru25w3Yc5PE5D7PF5B2/7RqiKRpmnwh/zbQCMrwLPiJDhqAdqlu3GLdPAvY4EkAJSg9N1fpvtS+Irxn0cAskv2olrMfjVeNFZQ43UpIUgNYAcGwolVRpCPpQeO9gRS0SiiohBUFzAVC1lLg/w21esWg"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 4",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 9166,
+            "data": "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"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 5",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 5014,
+            "data": "eJy9WE1oE0EUnt1NUrP9/9Okat0EoTVUaJMiiMVsaQUPhQoJ3kP6Y6EkpbGVlkJ79uClF/FQehAvHgTP0Q14Uy/ag1jv9ediKPQgHnQ3u+8lM7OTpKHt0GV35v198703+7ZRp5dmM9rEeGJifPKOlswuZRez82va/dEhbTB9TbOlqVw6NTOrTmXTqYcL2UxOi6kSoUbRoOeegrMeJ8caZX2JXYAxVxoBXWRYbwBZcqLIBKORiZXl1dnoTE6LRlUpcH0y+TfkLxz2/Fu/OvAtzkEEhdcxa+yJFexpfozBYoCCXqdCWYC7IDW26YwtWLfpC+kCz2UHDHihQlD/1E3xc2xssG4MlngMArZgQWSI4PejFPMYWqoVuraHk+IHPBQb5meLXg/op+U5rNfalFGLFqN0gnLayIiKIAZKJXcgTDupOvjd0cME/bt4+GZjZC8PBlDjL58ob3ePno4d3dqc29k9iD+374bsHkEUmRtbDDKOVjxkzY93pm6uvc9vUxQECg6yfKPIGuYMjhgG2q6enIYpsG+BswuEXNOKXKOodUhOHtkZBTIPwvb31T+/9vcYCsK6KNC97OLafDYTm9SGVed5OpNcXkhl5lcWnV4/rCZWludSafNQ31AVkSdmvVZ9GiJ7ODk/hqzXzM/4SR0IYUB7mNzVGajhJCF1p30Qzpi6gC6RukbjO+MqUk0mHqSWzIqMjapNd1/lnx1+Wb8NxU+3m7BufQ1I5l/EB5pSaYHZhvMxg5+FrkKLU1kg9KBZWcMJFIYpPEQQtah3uaMGz84nKaZOsarLY14+SaBR8kcqsWiAhYqgiLbuJWJeylsHc9lXMWHVkReNw+J1RFIIjK6ATj88wErEQxA5xpDszF4GHSRa1IqRaNRMPHrxrvfjB0yJ0zML7inx0Hsk8DWsNJmTc+blE2lgSi4C9j5ATUXwUvT59c+h2ObG17Au+4mddDehByWYErViwqpjSvo4LCyDYwyDujsvPiYSFlKzC2oUtpiLXoGwvCUvcskyeMGVwSZCD/Ast1Zg4YRtVCRaWAULQJAAFBY1CaIb0MGV8/DQC1bl6i4jdKq7B3S46iY0Wt09N+ccOfPPT1xpN28d5uXzCjT4XXYBFiqCn7jxZia4k4hItRIMEigeuatiwqpjzXZxWJDxTjDqAB1YkYBxyYXxiqTajLeDDtduKGjCdqMSAR/dpFpHkVk+ekgdfLQCdnigsTRT1kXD+fnCUCwiLFZ8skADs48RsKEh4y1ghmHgVY6BK4iuaJU20SrnsJ9bCfB+FNYPlDhpYs2lFs5hB+/QxzjEtzC+8CMKmF8CUTc8tIExngPwhw02IkPTBA4ipQVL/h/MJmGq"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 6",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 5014,
+            "data": "eJy9WFtIFFEYPjOzu+p4v9VqpeMFtEVBXYkkaUc0CFIMlJ6CWLwlyK64WiqBPvcgQS/mg/gQEfRQ7y3Ngm8lPXQho3eph0ACn4JqZmf+f/acmbO7bqsHB885/+073/+f+Ufl0fmpiDI4MDY4MHRNGY/OR+eiMyvKrd4OpX3iomJKw7GJ8OSUPBydCC/ORiMxJSgLhBqHIXrtUdseHTZent/H/ZHdP7HQ458arG8w63ZTH9eCu2NCppPDr6YHwBu2nihYUUSC0cjg0sK9qZ7JmNLTIwv+zqHx301Fif2av6utbd9CrAdU2Aga4yNfwVy+ijNYNFBQs1SwBXgKkuGY1lin91tUjmfbAQOeq1CnLtL8HBsb7GtJGoN1gK0uwTNE8BU082z18ENn9pAvfsDDYc78rNP7fjX/nreeGMOuigTHgZaJFi15g2JKd7eMIPqSN/aAm3aSdjhPBwNB3+l8fnvk6FOcNmhRX2xIb3aONvuPrqxNb+8chJ6avzXRPQIvsmOsM8g4tOrIih9uD/etvI0vUxT4E+9NZPE9C9neMZHlzBlcMQy0nD45/0mB//QCIde0oqNRZLok+Ud24oHwIkitHZuvtz8jBSDgBboZnVuZiUaCQ0qXbM1HI+MLs+HIzNKc1eu75LGlhenwhH6pL8kSzxOzn6k+tfT2Ler3DuM18yOUrwvBDYjcZRko5yQhdSd9EWo7T4k6CCiQrEbuJ3NUpDw+djc8r1dksFcuuP4yvvXry+pVKH5oN3bxC0TQfwI+0BSSG8wxrI8Z/Cx0FRqcihyhB81sDStQMyxhEkDUvN7ljho8W5+kmDrJqC6P/vgEjkbSH0nFogAWKoLEO7qX8Hmxjw7moi9lwaojL4oDi9cSCU1g1Ag6DTCBnYCHIHKMIZiZvQA6SDSvFSPRqDl2/9lu7d47TInVMxPuKfHQZyTwNSwV6ItC/fHxNDAl5wB7PaCmIngp+orUD03BtQdfm1WxiJhJdxN6UIIpkVMWrDqmpN6BhWWwn2FQdefFx0TCQip2QY3CEn3TyxHaR/IilyyDZ10ZLCD0AM9iaQoWh7CMikQL02ABCAKAwqImdegGdHDnDExqwcqubhuhVd01oOOobkKjVd1zU2jJmT9+QlK5sak/Pi9Hw3nKKsBCRSgibrzpCa4kPFKNBIMEikesSlmw6lizVQ4syHglGFWADuwIwLjgwnhKUk3Gy0HH0W5AMX27kQmHj2qSrqOILB81JAs+SgE7TGgsxZT1oWb9+0KTDCIMVnwiRwOzjxGwoSHjJWCGYeBVjoFTiE5plSbRssNhg2PH7/QjsX6gxEkBay6UOBxWOB36GIf4FsYXfkAC8/MgqoZJGRjjPQB/2GADIjRN4CCQ3DDk/wAm+m31"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 2",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 8251,
+            "data": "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"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVetLFFEUn9ldd2uoPlTmo6yxIHIpsNYgbWnHNAuyLFYNUstlfWs75gs0NT8lEWhbQRCkaC/9ED20IFgaHxVGTx/Qqn0wTaOElK2WLMV27p1za0Yt/4AOO+zvd8+555x772/mMjG5qTY2ItwcER65i43lc/kcPr2YjQ/ZyG6wBrHYa8m3WlJSmWjeainI5G35rIGhKWTjJmpe9jvOgGw1N1fc5LTHTLWhUEBIXeJVdsZS6ZhGdt6Rhsy35Vh7tvlVY5Wxfd2T15pFPab3ZtVGwfpZ+IYSjDmOD7yoGU2yG4el8TYcJ0AplVhBfFTSv2gRhXlFqVtS8tkQhu4KNJws7V3L+W6KjP0ZOGGChiCBjqLUlJ8H+HgeHLSQBAPvvZEbpj76nfCky0+1y3rdhNctjnmgP/vV5C/xkbKe7J27XSZvie9/22Rsnhwz+Unc6XhYN5Q1SngCyjdi8pH4EJo/SPL3oPh+4n+H/F3E/xHxNuLvrj7YnTFy1Qjcif0CxPfj+QLUf4nzC96y/IMCrOcw7o/E435GBcgfjddH4nH/LuKvxftD6uP1ugXF/gqK/Rfw4S3lNJ6zaX1sP3c/exknHvLtzPFr41MY49zLEa66c/N5ylpvhMvjFg3UNGOcM5H1xRm1AuFEVBvjveEb/Pdl+yAcNnxqU+UUxkGnh7nWal+EcS9+COs669O3NmPsLqBP8FH+CA/7Jlc1OjHGe7MS4UfJAfcCpjC+qyntOFS9CuH6hr5+e2AAwvbo0LFnTRhXjF9UaaNWI8xfcHtzToyPbIsLKslag/ZBJliluoGDYIGDYIGDYIGDYDslDoIFPwgWOAgWOAgWOAgWOAgWOAgWOAiW1JMECxwECxwE2ynLP0j8IFh5P6OEg2Dl/bsIB8HK1+sWFPsrKPb/v2BnESytfKuVlwn6XOezmxkVNYf9SFhuWH+9zqicCR9zuX+GVcjnqbgDfE5xOm8zRLLBjIRjbLF5mRZbemGOdDsGM+bCvDSLFXWmmSMzxSSKle1GZUfKTv8eB6biZjTBxJozLLmeJkIZ3Z5bjkuuNyU7yj8UTXzqu+JwNWyP7xiJC5Umt4g3IO356bUQSdM0uSH/NNAImiEOLJQcNAD9v6pxs1UTB7DBmwBKUIuHq/Y82rkiZvaig15k69HMZz26GTm8KKm7BTBJC8ALgmFEr6FIRVKDxmsDKejVkFANIyroC4Ssp8D/C95O4KY="
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVftLFFEUnpldd2uwoNJcLWssiFwKKguylmZMsyLLYrWg97Ju5qMd0yx691MRgbYVCEWG9lIoemhBsDQ+Kowe5gNatR9M07CFlM2WrKR27p1zaUbN/oAOO+z33XPuOefe+81cNjnH4eTi46zxcQkruBQxR8wW0w9yGxfO4WbboznsteXZbWkONkm02/ZliM48LoalKWR9PDWKlfYXXTrQ2cM7NufrZ9Z38CHM3pBbTpMAfmVcgjjvrEXBq6smVEEByTE+6OgZ2yn3L2Tn3buQmar21GZZ68sLLLUzn73RBzfzH6zMHMn+Wfoqh/G97r3tr4q921yWLmW8BsdJUJiRK8gPo/zLFp+fu9+xIC2PW8jSjVExx4+0zBBMcxNSfkQN8NAQJDBSlI4KD4CwwIODxpJg4C03c5bodnwjfNvl54ZJLX7CS8YlPzKf7ecjFN59tDlr+UofH6rwde8qLJU/e/lwhXvcj0s6M72Eb0H5uvkwhXei+R0kfzOKbyP+98jfSPw9iNcQf1Phhqbd3dcswD3YL0F8G54vQf3XOL8UqsrfIcF6NuP+SDzuxytB/iS8PhKP+/cR/xW8P6Q+Xq9f0uyvpNl/CR/eREEfOJvqp65zD7MmCfIh383ou943iDHOHYJwwb3bL9NmhCJ8LDW4vbgS4+yBzC+exMkIb0W1MV4TNztibVYYwku6Ts49NYhx9OkuobrQhDDuJRxhY0Np+qJKjP376MNiYgTCXaadBeUejPHeTEH4yc7IB5GDGN/XH6nbVDgV4dKy1jZXVCTCrqTY3hcVGJ/oK2IMidMQFi/4QwUPxtsXp0YfypyO9kElWK26gYNggYNggYNggYNgGxQOggU/CBY4CBY4CBY4CBY4CBY4CBY4CJbUUwQLHAQLHATboMrfQfwgWHU/XsJBsOr+fYSDYNXr9Uua/ZU0+/9fsMMIlta+1dpLB32u87j5LEONYN+3hMTMulFi0c6Ej7naP8ROqOcxwnox+2C66IxJ4OaxCk52puRm2Jzp+dnK7TiPtebn7rLZUWf6ETJT7Fa5ssui7Ujb6d/jwBhhSBNsinW3LSfQRCxrXHXHfdH39tCyYx/3D3xqver2lS3dWNedGqtMrpJvQDrwMxsgkqZpckP+aaARNEMeGKs4aADm0aoJw1WTB7DBmwBK0MmHqws8hpEihvZihF5U69H/y3qMQ3IEUUp3Y2CSAUAQBMOIWU+RiqQGjdcGUjDrIKEORhjoC4RspsD/G11k7Yw="
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVetLFFEUn5ldd2uoPmTmo6zRInLpbVHW0oxpFmRZrBb0XlYzH+2YptC7T0UE2lYQBBnaS4OeWhQsjY8SpTJf0Kp9ME3DBJUtl6ykdu6dc2lGzf6ADjvs73fPueece+9v5rJxGUl2LirSEhUZvZaLFzPEdDH5MLd16Txuri2Mw15rls2amMTGijbroRTRnsWFszSFrJ+nxrDQ7oXL+6oa+XEJ0b6TxF6+pu7ewOw7jAB+ZVyCuJyOBe21T6eXQQEpaZLP8XPWM85fyC469yELKDtQmWZ5W5xrrpxVVaef0MR/tDDzJFuvNCCH8X3Og21v8nt2OcydyngFjpOgMCNXkB9G+ZctKjszJ2lJYha3lKUbQsJPHmsOFQLmR8f/CBnkoSFIYKQoHRXoBf7eBweNJ8HAm29nrNTt+Ub4rqs1Bt9mD+EFE+Oemc5/5YMU3nW8KW3NOjfvp/BN70vMpT/7+ECFu5zPCzpSewjfgfJ18f4K70Dz20n+JhTfSvwfkL+B+LsRryD+xrwtjfu7bpiBu7BfgvhWPF+C+rU4v+Snyt8uwXq24/5IPO6nR4L8sXh9JB737yb+a3h/SH28Xo+k2V9Js/8SPrzJgt57NuUvHReepPkK8iE/SOm/2T+EMc49BeHch3dfJ4b6IXwiYUJbfinG6YOpX1wxUxHeiWpjvCFybtDGNH+EV3aenn9mCOOws51CeV4AwriXQISN9YXJy0ox9hyij4oxQQh3BuzNLXZhjPdmGsIv9gY/Dh7C+JH+WPW2vOkIFxa1tDpCghF2xEb0vSrB+FT/ZcYQMwNh8ZLHT3BhvHtFQtiR1JloH1SC1aobOAgWOAgWOAgWOAi2XuEgWPCDYIGDYIGDYIGDYIGDYIGDYIGDYEk9RbDAQbDAQbD1qvztxA+CVffTQzgIVt2/m3AQrHq9Hkmzv5Jm//8LdgTB0tq3WnvpoM91FreYZahR7PuOKeFzbhWYtTPhY672D7NT6nmMsFlMP5ws2sOjuUWsguPs8ZkpVntydrpyOy5iLdmZ+6w21Jl+lMwUu1Ou7DBrO9J2+vc4MEYY1gQbb9lvzfA2EcEa1993XnG/O7L6xKecwc8t153uolVbq7sSIpTJZfINSHt/JgNE0jRNbsg/DTSCZsgD4xUHDcA0VjVhpGryADZ4E0AJOvlwdd7HMFrE8F6M0ItqPfp/WY9xWA4fSuluHEwyAPCBYBgx6SlSkdSg8dpACiYdJNTBCAN9gZBNFPh/AxI/7Ww="
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVetLFFEUn5ldd2uoPmTmo6yxInLpbVHW0qxpFmRZ7FrQ02U189GOaQY9ND8lEWhbQRBkqD006KlFwdL4KDEqywe0ah9M0zBBZcslK6mde+dcmlGzP6DDDvv73XPuOefe+5u5bGx6op2LjDBHRkRt4CxCupAmJB3jdqxYyC2whXLYa820WRMS2RjBZj2SLNgzuTCWppAN8NQ4VtKzZFV/bZPotkT5ThH6+G0Ndwbn3WIqwS+PixAX37m4o/7xzEooICZO8ck+a81z/kJ2wXkAWUDloZpU85uyfGPN3Nq32knN/Eczs1C09YmDUhjf7zzc/rqwd6/D2CWPV+M4EQozUgXpYeR/ySKzMo4mLk/I5FawdGNI2KmTLXNMAYuiLD9ChnhoCBLoKUpDBXqBv/fBQRNJMPCWm+lrNPu/Eb73ygudb4uH8KLJsU8M577yQTLvzm5OXb/RzfvJfOv7cmPFz34+UOYu59OizpRewnejfN28v8w70fwOkr8ZxbcR/wfkbyT+HsSrib+pYHvTwe5rRuAu7Bchvg3PF6F+Pc4v+inyd4iwnl24PxKP++kVIX8MXh+Jx/27if8q3h9SH6/XI6r2V1Ttv4gPb6pJ6z2bqueO849SfU3SId9LHrg+MIwxzj0N4fz7t18lzPFDOCduUnthBcZpQylfXNHTEd6DamO8OWJB0JZUf4TXdJ1elDeMceiZLlNVQQDCuJdAhPUNxUkrKzD2HKFPCNFBCHcFxOeXuTDGezMD4WfxwQ+DhzF+oD1Zt7NgJsLFpa1tjpBghB0x4f0vyzHOHbjE6KJnISxc9PiZXBjvWx0XejxlNtoHhWDV6gYOggUOggUOggUOgm2QOQgW/CBY4CBY4CBY4CBY4CBY4CBY4CBYUk8WLHAQLHAQbIMifwfxg2CV/fQSDoJV9u8mHASrXK9HVO2vqNr//4IdRbC0+q1WXzroc53JLWMZagz7vnta2PwbRUb1TPiYK/0jLFc5jzFtE9KOJQn2sChuKSvjWLslI9lqT8pKk2/Hpaw5K+OA1YY6046RmWL3SJUdRnVH6k7/HgfGmEY0wVrMB63p3ibCWf2mu87L7nfH1+V8Ojr0ubXE6S5du6OuOy5cnlwp3YC092fQQSRN0+SG/NNAI2iGNDBRdtAADONVM41WTRrABm8CKEEjHa7G++jGihjZix56UaxH+y/r0Y/I4UPJ3U2ASToAPhAMIwYtRSqSGjReG0jBoIGEGhhhoC8QsoEC/2+sFPEy"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVftLFFEUnpldd2uwoNJcLWssiFwKKntZS7OmWZFlsVrQe1nNfLRjmkVvf0oi0LYCocjQXgpFDy0IFmfVDKOH+YBW7QfTNExI2WzJSmrn3jmXZtTsD+iww37fPeeec+6938xl4zOT7Vx0lCU6KmYNlyBkChlCylFu6+J53FxbOIe91mybNSmZjRNs1kOpgj2bi2BpClk/T41htQOFV4509ojLtudoZ9d38EuZgwF37AYX+OVxEeIq5yzxX++a5IICYvJEv5PnrHnOX8guOvchM7gO1KRb6svyTTWzn73R+jfzHyzMPNH2WfwqhfF9zoPtr4p6dzlMXfJ4NY4ToTAjVZAeRv6XLDon63DyoqRsbjFLN4ZFnD7RMstsmB+T8CNskIeGIIGeojRUsA8E+R4cNJ4EA2+5nblCs+cb4buuPtdNafESXjwh/onx/AAfIvPuk83pq9d6+ECZb3pXbqr42ccHy9ztrCzuTOslfAfK180HybwTze8g+ZtRfBvxv0f+RuLvQbya+JsKtjTt775hAu7GfhHi2/B8Eeq/xvnFQEX+DhHWsx33R+JxP70i5I/D6yPxuH8P8V/D+0Pq4/V6RdX+iqr9F/HhTTZrfWdTVeu48Dh9ilk65Pup/Tf7hzDGuQMQzn9w92XSrECETyX6txdVYJwxmPbFHTsV4Z2oNsYbouaGbEwPQnhF15n5eUMYh5/tMlcVGBDGvQQjrG8oSVlSgbH3EH1ciA1BuMuwN7/MjTHem2kIP90b+ih0COOH2hN12wqmI1xS2trmCAtF2BEX2feiHOPc/kJGFzsDYeGSN9Dsxnj38sTwY2kz0T4oBKtWN3AQLHAQLHAQLHAQbIPMQbDgB8ECB8ECB8ECB8ECB8ECB8ECB8GSerJggYNggYNgGxT5O4gfBKvsp5dwEKyyfw/hIFjler2ian9F1f7/F+wIgqXVb7X60kGf62xuIctQo9j3HQERc24Vm9Qz4WOu9A+zXOU8xrxZyDiaItgjYrgFrIzj7QlZqVZ7Sk6GfDsuYC05WfusNtSZdpTMFLtTquwwqTtSd/r3ODDGPKwJNsGy35rpayKS1a+757zseXts1amPhwc/tV53ekpXbq3rToyUJ7ukG5D2/Yw6iKRpmtyQfxpoBM2QBsbLDhqAcaxq5pGqSQPY4E0AJWikw9X4Ht1oEcN70UMvivVo/2U9+mE5/Ci5u3EwSQfAD4JhxKilSEVSg8ZrAykYNZBQAyMM9AVCNlLg/w3vv+7r"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVetLFFEUn9ldd2uoPlTmo6yxInJRqLYga2vXNAuyLFYLSstl1fXVjvkCTc1PSQTaVhAEGdpLP0gPLQiWxkeFUVk+oFX74CONEnJZa8lKbOfeOZdm1PIP6LDD/n73nHvOuff+Zi4Tm51iYyMjTJERUbvZOC6by+KshezhzaHseksIi73mXIs5OYWJ4SzmvHTOlsvqGJpC5jJQczIXvzbR2t6eM+XQIVvZBB5xXA9xA3xy6Hh92A4owKcs8ik5by53TCG75EhF5t90sjXT9KauQt+65vlb1YJuwweTIpS3fOG/CWGGMcep/tdVo4l2/bA43oLjeCisECoIj0L8FywyP6cgZVNyLruZoTuDdWeKe1Yb/cOi4n4GTxigIUigoSglFeAFft4HB80nwcB77mRvU574TnjitRfqJT0ewqsXxj7WXvhqCBT5SEl35q49boOvyA+8b9A3/hozBIjc6XhSPZQxSvgxlG/E4CfyITR/kOTvRvF9xD+A/J3E/wnxFuLvqjzUlTZyUw/cif08xPfh+TzUb8f5eV9J/kEe1nMU90ficT+jPOSPwesj8bh/N/Ffx/tD6uP1enjZ/vKy/efx4S02qrxn0/zMfvFR5hKjcMj30l23XJMY49xLEa64X/8qebUvwqXxC/qrGjHOmsgYd0YvQzgB1cZ4X8T6wP2ZfghvGz4bVj6Jcci5YWNzpT/CuJcAhDUdNdYtjRh78ujTXHQgwsP+SRV1Tozx3ixH+GlS0MOgSYwfqIrbjlSuQLimtrfPHhyEsD0mfOxlA8ZlrisKdfRKhLnLHl+jE+PjW+NDijJWoX2QCFaubuAgWOAgWOAgWOAg2A6Rg2DBD4IFDoIFDoIFDoIFDoIFDoIFDoIl9UTBAgfBAgfBdkjyDxI/CFbazyjhIFhp/27CQbDS9Xp42f7ysv3/L9gZBEvL32pKdumgz3Uuu5FRULPYj2NLdetuV+vlM+FjLvVPszLpPIXxIJdVaOVsuih2AyPiWFtcTrrZZs3PEm/HDYwpPyfVbEGdqWbJTDEJQmW7Xt6RvNO/x4EpjNOaYOJMaeZsbxPhjGbvXcdV97uinaUfCyY+995wuGu3H24biQ8XJzcJNyDt/WnVEEnTNLkh/zTQCJohDMwXHTQA7b+qGWeqJgxggzcBlKAUDlfpfdSzRUzvRQO9SNajmst6NNNy+FBid/NgkhqADwTDiFZFkYqkBo3XBlLQKiGhEkYU0BcIWUuB/zdpQ+kz"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVftLFFEUntldd2uwoNJcLWtMqFwKKguylmZNsyLLYrWg97Ka+WjHfIWm5k9JBNpWIBQZ2kuh6KEFwdL4qDB6mA9o1X4wTcWElM2WrKR27p1zaUbN/oAOO+z33XPuOefe+81cJiYtwcZGhJsjwiM3sbF8Gp/KJ+awu1cvY5daQ1jstWRYLfEJTDRvtWQm8bYMNpShKWTDHDWF5YyUXj7RMyCU7c3SBDd1C/30cZ/bNn0t+KVxDuKCl6zx3lo7ywQFhISZXvlnLUWOX8guOI4g09cea0gxN1UVGxuCn7/VeLdxH82qZYL1s/BVDOOGHMe7XpcNHrAbe6XxehwnQGGVWEF8VNK/aBFZ6dkJq+Iz2NUM3RIUeiqvfZFJvzwy9kfQKAcNQQIdRakpfw/w8zw4aDoJBt5+K22d+tA3wg9ceaGd0+4mvHxGzGPDuREuQOJ9+W0pGze7OF+J73hfbaz5OcT5S9zpeFLekzxI+D6Ur4/zk3gPmt9N8reh+E7i/4D8LcQ/gHg98beW7Go92nfdCNyJ/QLEd+L5AtR/g/MLvrL83QKsZy/uj8TjfgYFyB+N10ficf8u4r+K94fUx+t1C4r9FRT7L+DDm23SeM6m7pn9/KOUOUhS95KGbwyPYYxz+yBcfP/Oq/hFvggXxHl3ldVgnDqa/MUZNRfh/ag2xtvClwZsT/FDeF3v6eVFYxiHnOk11ZXoEca9+COsa65IXFODsTuTPslHBSDcqz9cXOXEGO/NPISfHg58GDiG8QNNXuOekvkIV1R2dNqDAhG2R4cNvazGuHC4VKWNWoAwf9Hta3JifHBtXEhu8kK0DzLBKtUNHAQLHAQLHAQLHATbLHEQLPhBsMBBsMBBsMBBsMBBsMBBsMBBsKSeJFjgIFjgINhmWf5u4gfByvsZJBwEK+/fRTgIVr5et6DYX0Gx//8FO4FgaeVbrbx00Oc6g13JqKhJ7Ps+n9DFN8uNypnwMZf7x1mhfJ7KtJNPzUnkbaGR7ApGwjG22PQkiy0xK1W6HVcw5qz0IxYr6kwzSWaK2S9WthuVHSk7/XscmMo0rgkm1nzUkuZpIozRbbnruOR6l7uhoD979FPHNYercv3uxr64MGlyrXgD0p6fQQuRNE2TG/JPA42gGeLAdMlBAzBMVc00UTVxABu8CaAEtXi4as+jnSxifC866EW2Hs2/rEc3LocXJXU3DSZpAXhBMIwYNBSpSGrQeG0gBYMaEqphRAV9gZANFPh/A0Ok7rc="
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVetLFFEUn5ldd2uoPmTmo6yxInLpbVHW0qxpFmRZrFb0XlYzH+2YZtBDkz4kEWhbQRBkaFka9NSiYGl8lBiV+YJW7YNp2kNQ2XLJSmrn3jmXZtTsD+iww/5+95x7zrl3fncuG50ab+PCw8zhYRFruBghVUgREo5wW5bM5eZYgznstaRbLXHxbJRgtRxKFGzpXAhLU8j6eGoUK/q4YFlvdaM4NTbCe4LQI26ru90/6yZTDn55nIe4kx3z22sfTTVBATF+glfmGUuO4xey8459yPzKD1Qlm1+X5BqrZlbXacc18e/NzFzR2iP2S2F8r+Ng26v87l12Y6c8XonjRCjMSBWkh5H/JQvPSDscvzgunVvC0g1BISeON88w+c2LiPkRNMBDQ5BAT1Eayt8DfD0PDhpLgoE330hdodnzjfBdl5/rvJvdhBeMj35sOPuVD5B5V2ZT8uq1Lt5H5hvflhrLfvby/jJ3Op4UdCR1E74D5evifWXegea3k/xNKL6V+N8hfwPxf0K8kvgb8zY37u+6ZgTuxH4R4lvxfBHq1+L8oo8if7sI69mO+yPxuJ9uEfJH4fWReNy/i/iv4P0h9fF63aJqf0XV/ov45U00aT3vpuKZ/dzDZG8kqbuJfUV9gxjj3JMQzr1362XcDB+Es2LHteWXYZwykPTFGTkZ4Z2oNsbrw+YEbEj2RXhF56l5OYMYB5/uNFXk+SGMe/FHWF9fmLC0DGP3IfqYEBmAcKff3twSJ8Z4b6Yg/HRv4IPAQYzva4/XbM3DR6KwuKXVHhSIsD0qtPdFKcbZfRcZXeQ0hIULbh+TE+Pdy2ODjyZNR/ugEKxa3cBBsMBBsMBBsMBBsPUyB8GCHwQLHAQLHAQLHAQLHAQLHAQLHARL6smCBQ6CBQ6CrVfkbyd+EKyyn27CQbDK/l2Eg2CV63WLqv0VVfv/X7DDCJZWn2r1pYM+1+ncIpahRrDvOyaFzL5eYFTPhI+50j/EspXzGNMmIeVIgmALieAWsjKOtsWkJVpsCRkp8u24kDVnpO2zWFFn2hEyU+xOqbLdqO5I3enf48AY05Am2Bjzfkuqp4lQVr/ujuOS683RVVkfDg98brnqcBWv3FLTFRsqTy6XbkDa8zPoIJKmaXJD/mmgETRDGhgrO2gAhtGqmYarJg1gg5MAStBIL1fjeXQjRQztRQ+9KNaj/Zf16Ifk8KLk7sbAJB0ALwiGEYOWIhVJDRqvDaRg0EBCDYww0BcI2UCB/zd0GO8z"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVftLFFEUnpldd2voAZn5KGusiFx6W5S1NGOaFVkWuxb0XlYzH+2YZtC7n4oItK0gCCrsqUJPLQqWxkeJUVk+oFX7wUcaKahsuWQltXPvnEszavYHdNhhv++ec885985357LxGUkOLjrKEh0Vs5Kzihliuph8kNu0cBY30x7OYa8ty25LTGLjRLttf4royOIiWJpC1sNTw9jYjrmLuytq+WZrjP8YsUsqrL7bO72QEcCvjPMQt6Z1TkvVk0kCFJCSxvgdPWM75fqF7LxrN7Kgkr3laZa3BTnm8mkV7/Sj6viPFmaWZO+SeuUwvtu1r+nNlc7tTnObMl6G4yQozMgV5IdR/mWLzs48kLQgMYtbyNI1YRHHj9RPFYJmx1h/hPXx0BAkMFKUjgr2gUDfg4NGkmDg9bczlup2fiN8++WXBv96L+F5o+Ofms5+5UMU3n60Lm3FKg8foPD1H4rMxT+7+WCFu13P8lpTOwnfivK184EKb0XzW0j+OhTfSPzNyF9D/J8RLyP+2tyNtXvab5iBu7FfgvhGPF+C+lU4vxSgyt8iwXq24P5IPO6nU4L8cXh9JB737yH+q3h/SH28Xq+k2V9Js/8SfnnjBL3v3ZS+cJ57nOaPJHU/pedmTz/GOPd4hHMe3HmdODUA4WMJo5quFGOc3pf6xR07AeFtqDbGa6NmhqxLC0R4advJ2af6MQ4/3SaU5gYhjHsJRthYfS15UTHG3v30YTE2BOG2oF05BW6M8d5MRPj5rtBHof0YP9Qfqdyci4/EtfyGRmdYKMLOuMjuV0UYn+i5yBhiJyMsXvAGCG6MdyxJCD+UOgXtg0qwWnUDB8ECB8ECB8ECB8FWKxwEC34QLHAQLHAQLHAQLHAQLHAQLHAQLKmnCBY4CBY4CLZalb+F+EGw6n46CQfBqvv3EA6CVa/XK2n2V9Ls/3/BDiJYWnuqtZcO+lxncfNZhhrCvm8dHzHjVp5ZOxM+5mr/ADuhnscIG8T0g8miIyKGm8cqON5hzUyxOZKz05XbcR5ryc7cbbOjzvRDZKbYbXJlp1nbkbbTv8eBMcKAJlirZY8tw9dEJGtcfc91yfP+0PJjnw70dTRcd3nyl22qbE+IVCaXyDcg7fuZDBBJ0zS5If800AiaIQ+MVBw0ANNw1YTBqskD2OAkgBJ08svV+R7DUBEDezFCL6r16P9lPcYBOfwopbsRMMkAwA+CYcSkp0hFUoPGawMpmHSQUAcjDPQFQjZR4P8NH4juLQ=="
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 3",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 2466,
+            "data": "eJztVftLFFEUnpldd2uwoNJcLWssiFwKKguylmZMsyLLYrX3a1nNfLRjmkXvfkoi0LYCocjQXgpFDy0IlsZHhdHDfECr9oNpGiakbLZkKbVz75xLM2r2B3TYYb/vnnPPOffeb+ay8ZnJDi46yhodFbOCSxAzxQwx5TC3ceEcbrY9nMNeW7bdlpTMxol224FU0ZHNRbA0hayXp0axnr6Cy4fau/iBLTn6mbVt0mZmf8Bth0kAvzLOQ9zpWYv8V1dMEKCAlDze7/hZW67rF7ILrj3ITBX7qtOttaV5luqZz9/q/Rv5j1ZmjmT/In2Tw/ge1/7W14XdO5yWDmW8CsdJUJiRK8gPo/zLFp2TdTB5QVI2t5Cl68MiTh5rmiGY5sYk/Azr56EhSGCkKB0V7ANBvgcHjSXBwJtuZS7R7fpO+I4rLwyTmryEF42Lf2w+18eHKLzzeGP68pUePlDh696XWcoHevhghbtdT4ra07oJ34bydfJBCm9H89tI/kYU30L8H5C/nvi7EK8i/ob8DQ17O69bgLuxX4L4FjxfgvpvcH4pUJW/TYL1bMX9kXjcT7cE+ePw+kg87t9D/Ffx/pD6eL1eSbO/kmb/JXx4EwW972wqnznPP0qfhCR1L7X3Ru8gxjh3AMJ59++8SpoRiPCJRP/WwnKMM/rTvrpjJyO8HdXGeE3U7JC16UEIL+k4PTd3EOPwMx1CZb4JYdxLMMLGuuKUReUYew/QR8XYEIQ7TLvzSt0Y472ZgvDT3aEPQwcxfqA/VrMpfyrCxSXNLc6wUISdcZE9L8swPtVbwBhipyEsXvQGCm6Mdy5ODD+SNh3tg0qwWnUDB8ECB8ECB8ECB8HWKRwEC34QLHAQLHAQLHAQLHAQLHAQLHAQLKmnCBY4CBY4CLZOlb+N+EGw6n66CQfBqvv3EA6CVa/XK2n2V9Ls/3/BDiNYWvtWay8d9LnO5uazDDWC/dgWEDHrZpFFOxM+5mr/EDulnscI68WMwymiIyKGm8cqON6RkJVqc6TkZCi34zzWmpO1x2ZHnelHyEyx2+XKTou2I22nf48DY4QhTbAJ1r22TF8Tkaxx1V3XJc+7I8tOfDrY/7n5mstTsnRjTWdipDK5Qr4Bad/PbIBImqbJDfmngUbQDHlgrOKgAZhHqyYMV00ewAZvAihBJx+uzvcYRooY2osRelGtR/8v6zEOyeFHKd2NgUkGAH4QDCNmPUUqkho0XhtIwayDhDoYYaAvELKZAv9vCCjusQ=="
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 4",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 9166,
+            "data": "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"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 5",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 5014,
+            "data": "eJy9WE1IFFEcfzOzu+ZoZmq19jluQbUYpBtBtLQTGnQICla6dVjWjyTbNU1DMfQWFAjhJTqIhwiiQ9B5a5aEDn3Qh0Fklw5lX5AieIgONrMz///se2+eq4v6cJh5/8/f+/3/b9646tnutpTWdDLedLL5lNaS7k53pTsGtPNH6rUDyYOarU30JhOtbeqZdDJxtTOd6tUiqkSoMWfQc1/WkcfIioZrL0Hgtgr/9VuJG5nF3BjLtOdGMHt58lL8zYPR6OTe52995R9iX+NyvZH8YyxYZrHZzJUvr8d/X7gd/ebIn9l2CFSWnCyym4009fX0tzW29mqNjaoUPNTc8q+uNDtfszi4b//nGAcRDB5HrDElNrCnmSizWAMM9GUauApcBSnAozNGQG7TV6cLIrsBGPBCg1r9XTXFz4qxgdw4kOOxFrDVZkWOCH66kWIeU0uFUheOsFr8QIS5ovkZoeVBfa0ih/RCizIK0WLkdlCv1tCgIoj9uZabEZadLDn41dHDBD07N/9kqGEqAw7Q4w9HlacTC3eiC8eH28cnZmL37Lshe2cQZebGCIOMoxU3WdnN8TPHBl5kxigKglkHWaZYZEVzBlsME40tXZyiKbBvwfVLhFzThkGdSVRok6w+snVKZG6Ese/9f39NTzEUhHRRonPproGOdCrSrB1WneezqZaezkSqo6/LOesPq/G+nvZE0tzUR1VFFImRF+pPQ+QPO+dHvfWa+RlbrQ0hTGgPk7tlJiq6SEjdWm+EdaYuqEtkWaP4lXEdqbbELya6zY6MHFFLTj/K3J3/OHgCmp8+bkK69TUgmX/hAFhKOQGzDOdjBj8LPZUWp7JA6UM318JJFIIpPIQRtejs8kYNkZ1PUiydYnWXz7wCksAiF4/kY9EAC5VBES3dT8S8uEsHdzmQN2HNkReNw+J3VFIdOO0Bm93wAJKwjyByzCHZld0FNki06ChGotEyfu3+5JZXL7EkzpmZ9S6Jj14jga9hpcScbDCvgMgCS7IDsG8H1FQGP0Vfqf6+LjI89Cmky6XELrqX0ocaLImaN2HNsSTbOSwsg1GGQd2blwCTCRupzAM1KstNoV+gdJfkRy5ZBrd5MlhC6AGR5Y15WDhlBZWJVi6BBSBIAAqbmtRiGLBByVZ42AJebne7CJ3urgEbrrsJjVb3rs0GR8/88xNTNpm3SvMK+AUW/CqrAAuVoZR48WYWeDMRkWoVGDTQPHJV3oQ1x56t4rAg45vBqRJsQCIB45IH43lFtRnfBDbccUNBEx43KhHwUU2WOlFklo8asgw+NgJ2eKCxlFHec4bz84WhWERYrARkgQVWHzPggYaMl4MbpoFXOSbOIzrvqLSJVrmAuzlJkI+jsHGgxUkJ6y6VcwEr+YABJiC+hfGFH1bAfSeoquGhApxxH0A8PGDDMhyawEE4J7D0/wHz8Iq7"
+          }
+        },
+        {
+          "name": "Roller 47 mm for slot 10 6",
+          "color": [
+            0.74902,
+            0.74902,
+            0.74902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 5014,
+            "data": "eJy9WF1IFFEUvjOzu+ZoZqa19jtmUC0K5UYUSTuhQVBRsNJTEcumJtmuuVoqhb4FBVL4Yj6IDxFFD/Xe0iwJPZT9UEZGLz2UFFEtgU9BNrMz58zeO3PXn9SLg/ee3+9+59y5o/KxtsaYUncgXHeg/qDSEG+Lt8abu5UTu6qUbdHtiqmNJKKRM43ykXg00tESjyWUoCwQaqRD9Nqjbr2R3rSnbQLlR0f/JkIDPzRYH2bW20x7XFsJ0lpjkffK9cjV5HRmDCSbMsOfOj96LvzqXn/taOXT157C8dDnsFilRX9qU4ZZ6FfywqcXw99P3az9YsmfmHaYQBSsLKKdjdR1tl9srDmTUGpqZMFfXd/wpyI/NVE63bNl68cQu1U06A8a4y3fwFw+TNIkpTUwUGdpYCtwF8R1sPUgfbS8UuVEtgMw4LkG5WoHzc+csYFcy9AYLAds5SmeI4Ivpplnu4efeuYIC8UPREjPm58+Wu5XFz7y0C1j2F2R4gTQZqJFy5yghLJzp4wg9mZO7CS37CTncO4OBoI+XX335NGp8STtUKne75cej0wN1k7t620aHpkM3TZ/a6J7Bl5mx+hjkHFo1ZEVXBs+srf7WbKLosCfemkiS45ZyMbmiGzenMERw0RduYvznxT4ly4Rck0b+lUm0UyHZOGRLXoiPAjSlqrBR8PvkAJQ8BIdj7d2N8djwXplh2zNj8Ua2lsisebOVuuu3yGHO9ubIlH9UO+WJV4kRj5Tf2q5/SvVr1XGa+ZbaKEOBDchcjfLRPMuElK32AehrHqJqIOEApnVmP/OHB0pN4TPRtr0jgzukvMOPUgO/X7fsx+aH64bu/kFIug/AR9YChkBsw3rYwY/C12VBqciR+lBN9vCSrQZljAJIGre3eWOGiJbn6RYOsnoLo/++ASORSYeycaiABYqg8TbupfwebG3Du6iL2vBmiMvigOL11IJFeC0CWw2wgQkAQ9B5JhDMCu7AWyQaN5VjESjZfjSndGysedYEuvOTLmXxEPvkcDXsJSnL5bpj49ngSVZB9jXAmoqg5eiL199UxHsvfxhsyrmE7PobkoParAkctaCNceSrHVgYRmsZRhU3XnxMZmwkQpcUKOyUBd6OUp7S17kkmVwjSuDeYQeEFlcnoXFoSyiMtHKHFgAggCgsKlJOYYBG5SshkkZeNndbSO0ursUbBzdTWi0qnttlll65o+fkLTCEOqPz8uxcO6yBLBQGfKJG296gVcSHqlGgUEDzSOWZC1Yc+zZEgcWZHwlOBWDDUgEYFxwYTyrqCbjK8DGcd2AYe7rRiYcPlaRXDeKyPJRSmbBx3LADhMaSwHlndasf19okkGEwYpP5Fhg9TEDXmjIeCG4YRp4lWPiLKKzrkqTaNkRcKND4nfGkdg40OIkj3UXCh0Bi50BfUxAfAvjCz8ggft6UK2CSRE44zmAeHjBBkS4NIGDQEZg6P8BTsSXBg=="
+          }
+        }
+      ],
+      "source": "Motedis_194_10.stp"
+    },
+    {
+      "uid": "F2",
+      "name": "mount:bore",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "4309.008.047"
+    },
+    {
+      "uid": "F1.b1",
+      "name": "Roller 47 mm for slot 10 1"
+    },
+    {
+      "uid": "F1.b2",
+      "name": "Roller 47 mm for slot 10 2"
+    },
+    {
+      "uid": "F1.b3",
+      "name": "Roller 47 mm for slot 10 3"
+    },
+    {
+      "uid": "F1.b4",
+      "name": "Roller 47 mm for slot 10 7"
+    },
+    {
+      "uid": "F1.b5",
+      "name": "Roller 47 mm for slot 10 8"
+    },
+    {
+      "uid": "F1.b6",
+      "name": "Roller 47 mm for slot 10 9"
+    },
+    {
+      "uid": "F1.b7",
+      "name": "Roller 47 mm for slot 10 10"
+    },
+    {
+      "uid": "F1.b8",
+      "name": "Roller 47 mm for slot 10 11"
+    },
+    {
+      "uid": "F1.b9",
+      "name": "Roller 47 mm for slot 10 12"
+    },
+    {
+      "uid": "F1.b10",
+      "name": "Roller 47 mm for slot 10 13"
+    },
+    {
+      "uid": "F1.b11",
+      "name": "Roller 47 mm for slot 10 14"
+    },
+    {
+      "uid": "F1.b12",
+      "name": "Roller 47 mm for slot 10 15"
+    },
+    {
+      "uid": "F1.b13",
+      "name": "Roller 47 mm for slot 10 4"
+    },
+    {
+      "uid": "F1.b14",
+      "name": "Roller 47 mm for slot 10 5"
+    },
+    {
+      "uid": "F1.b15",
+      "name": "Roller 47 mm for slot 10 6"
+    },
+    {
+      "uid": "F1.b16",
+      "name": "Roller 47 mm for slot 10 16"
+    },
+    {
+      "uid": "F1.b17",
+      "name": "Roller 47 mm for slot 10 17"
+    },
+    {
+      "uid": "F1.b18",
+      "name": "Roller 47 mm for slot 10 18"
+    },
+    {
+      "uid": "F1.b19",
+      "name": "Roller 47 mm for slot 10 19"
+    },
+    {
+      "uid": "F1.b20",
+      "name": "Roller 47 mm for slot 10 20"
+    },
+    {
+      "uid": "F1.b21",
+      "name": "Roller 47 mm for slot 10 21"
+    },
+    {
+      "uid": "F1.b22",
+      "name": "Roller 47 mm for slot 10 22"
+    },
+    {
+      "uid": "F1.b23",
+      "name": "Roller 47 mm for slot 10 23"
+    },
+    {
+      "uid": "F1.b24",
+      "name": "Roller 47 mm for slot 10 24"
+    },
+    {
+      "uid": "F1.b25",
+      "name": "Roller 47 mm for slot 10 25"
+    },
+    {
+      "uid": "F1.b26",
+      "name": "Roller 47 mm for slot 10 26"
+    },
+    {
+      "uid": "F1.b27",
+      "name": "Roller 47 mm for slot 10 27"
+    },
+    {
+      "uid": "F1.b28",
+      "name": "Roller 47 mm for slot 10 28"
+    },
+    {
+      "uid": "F1.b29",
+      "name": "Roller 47 mm for slot 10 29"
+    }
+  ]
+}

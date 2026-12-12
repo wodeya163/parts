@@ -1,0 +1,116 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "Material",
+      "expression": "'Steel'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    }
+  ],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Base1",
+      "type": "base",
+      "bodies": [
+        {
+          "name": "Motedis-LP20301",
+          "color": [
+            0.956863,
+            0.956863,
+            0.956863
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 16064,
+            "data": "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"
+          }
+        }
+      ],
+      "source": "Motedis_LP20301SB.stp"
+    },
+    {
+      "uid": "F2",
+      "name": "mount:mount_a",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "origin": [
+          -27.5,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "uid": "F3",
+      "name": "mount:mount_b",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "origin": [
+          -67.0,
+          0.0,
+          56.0
+        ],
+        "x_axis": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Motedis-LP20301"
+    }
+  ],
+  "configurations": {
+    "options": [
+      "Material"
+    ],
+    "closed": true,
+    "parameters": [],
+    "default": "Steel",
+    "rows": [
+      {
+        "name": "Steel",
+        "values": {
+          "Material": "'Steel'"
+        },
+        "part_number": "LP20301SB"
+      },
+      {
+        "name": "Aluminium",
+        "values": {
+          "Material": "'Aluminium'"
+        },
+        "part_number": "LP20301",
+        "supplier_url": "https://www.motedis.com/en/NEW-Pivot-plate-84x3-2030-series-t3-Laser-cut"
+      }
+    ]
+  }
+}

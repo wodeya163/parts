@@ -1,0 +1,83 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Base1",
+      "type": "base",
+      "bodies": [
+        {
+          "name": "Motedis KFL000",
+          "color": [
+            0.752941,
+            0.752941,
+            0.752941
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 19318,
+            "data": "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"
+          }
+        }
+      ],
+      "source": "Motedis_KFL000.stp"
+    },
+    {
+      "uid": "F2",
+      "name": "mount:bore",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          7.75
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "uid": "F3",
+      "name": "mount:mount",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Motedis KFL000"
+    }
+  ]
+}

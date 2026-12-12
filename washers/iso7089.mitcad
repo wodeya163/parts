@@ -1,0 +1,264 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "d1",
+      "expression": "5.3 mm",
+      "unit": "mm",
+      "value": 5.3,
+      "comment": "Hole diameter"
+    },
+    {
+      "name": "d2",
+      "expression": "10 mm",
+      "unit": "mm",
+      "value": 10.0,
+      "comment": "Outside diameter"
+    },
+    {
+      "name": "h",
+      "expression": "1 mm",
+      "unit": "mm",
+      "value": 1.0,
+      "comment": "Thickness"
+    },
+    {
+      "name": "Size",
+      "expression": "'M5'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    }
+  ],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Washer",
+      "type": "cylinder",
+      "plane": "xy",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "d2",
+      "height": "h",
+      "operation": "new_body"
+    },
+    {
+      "uid": "F2",
+      "name": "Hole",
+      "type": "cylinder",
+      "plane": "xy",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "d1",
+      "height": "h",
+      "operation": "cut"
+    },
+    {
+      "uid": "F3",
+      "name": "Mount seat",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mount": {
+        "name": "seat",
+        "kind": "hole"
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Body1",
+      "appearance": "zinc_plated"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "zinc_plated",
+      "name": "Steel - Zinc plated",
+      "base_color": [
+        0.74,
+        0.76,
+        0.79
+      ],
+      "metalness": 1.0,
+      "roughness": 0.27,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    }
+  ],
+  "configurations": {
+    "options": [
+      "Size"
+    ],
+    "closed": true,
+    "parameters": [
+      "d1",
+      "d2",
+      "h"
+    ],
+    "default": "M5",
+    "rows": [
+      {
+        "name": "M1.6",
+        "values": {
+          "Size": "'M1.6'",
+          "d1": "1.7 mm",
+          "d2": "4 mm",
+          "h": "0.3 mm"
+        }
+      },
+      {
+        "name": "M2",
+        "values": {
+          "Size": "'M2'",
+          "d1": "2.2 mm",
+          "d2": "5 mm",
+          "h": "0.3 mm"
+        }
+      },
+      {
+        "name": "M2.5",
+        "values": {
+          "Size": "'M2.5'",
+          "d1": "2.7 mm",
+          "d2": "6 mm",
+          "h": "0.5 mm"
+        }
+      },
+      {
+        "name": "M3",
+        "values": {
+          "Size": "'M3'",
+          "d1": "3.2 mm",
+          "d2": "7 mm",
+          "h": "0.5 mm"
+        }
+      },
+      {
+        "name": "M4",
+        "values": {
+          "Size": "'M4'",
+          "d1": "4.3 mm",
+          "d2": "9 mm",
+          "h": "0.8 mm"
+        }
+      },
+      {
+        "name": "M5",
+        "values": {
+          "Size": "'M5'",
+          "d1": "5.3 mm",
+          "d2": "10 mm",
+          "h": "1 mm"
+        }
+      },
+      {
+        "name": "M6",
+        "values": {
+          "Size": "'M6'",
+          "d1": "6.4 mm",
+          "d2": "12 mm",
+          "h": "1.6 mm"
+        }
+      },
+      {
+        "name": "M8",
+        "values": {
+          "Size": "'M8'",
+          "d1": "8.4 mm",
+          "d2": "16 mm",
+          "h": "1.6 mm"
+        }
+      },
+      {
+        "name": "M10",
+        "values": {
+          "Size": "'M10'",
+          "d1": "10.5 mm",
+          "d2": "20 mm",
+          "h": "2 mm"
+        }
+      },
+      {
+        "name": "M12",
+        "values": {
+          "Size": "'M12'",
+          "d1": "13 mm",
+          "d2": "24 mm",
+          "h": "2.5 mm"
+        }
+      },
+      {
+        "name": "M14",
+        "values": {
+          "Size": "'M14'",
+          "d1": "15 mm",
+          "d2": "28 mm",
+          "h": "2.5 mm"
+        }
+      },
+      {
+        "name": "M16",
+        "values": {
+          "Size": "'M16'",
+          "d1": "17 mm",
+          "d2": "30 mm",
+          "h": "3 mm"
+        }
+      },
+      {
+        "name": "M20",
+        "values": {
+          "Size": "'M20'",
+          "d1": "21 mm",
+          "d2": "37 mm",
+          "h": "3 mm"
+        }
+      },
+      {
+        "name": "M24",
+        "values": {
+          "Size": "'M24'",
+          "d1": "25 mm",
+          "d2": "44 mm",
+          "h": "4 mm"
+        }
+      }
+    ]
+  }
+}

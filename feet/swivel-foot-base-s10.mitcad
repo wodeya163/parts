@@ -1,0 +1,94 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "D",
+      "expression": "29 mm",
+      "unit": "mm",
+      "value": 29.0,
+      "comment": ""
+    },
+    {
+      "name": "H",
+      "expression": "10.4 mm",
+      "unit": "mm",
+      "value": 10.4,
+      "comment": ""
+    },
+    {
+      "name": "Size",
+      "expression": "'30'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    }
+  ],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Base",
+      "type": "cylinder",
+      "plane": "xy",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "D",
+      "height": "H",
+      "operation": "new_body"
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Body1"
+    }
+  ],
+  "configurations": {
+    "options": [
+      "Size"
+    ],
+    "closed": true,
+    "parameters": [
+      "D"
+    ],
+    "default": "30",
+    "rows": [
+      {
+        "name": "20",
+        "values": {
+          "D": "19 mm",
+          "Size": "'20'"
+        },
+        "designation": "Base 20 for swivel feet, series 10",
+        "part_number": "4699",
+        "supplier_url": "https://www.motedis.com/en/Base-20-for-Swivel-Feet-PA-Series-10"
+      },
+      {
+        "name": "30",
+        "values": {
+          "D": "29 mm",
+          "Size": "'30'"
+        },
+        "designation": "Base 30 for swivel feet, series 10",
+        "part_number": "4701",
+        "supplier_url": "https://www.motedis.com/en/Base-30-for-Swivel-Feet-PA-Series-10"
+      },
+      {
+        "name": "40",
+        "values": {
+          "D": "39 mm",
+          "Size": "'40'"
+        },
+        "designation": "Base 40 for swivel feet, series 10",
+        "part_number": "4702",
+        "supplier_url": "https://www.motedis.com/en/Base-40-for-Swivel-Feet-PA-Series-10"
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Base1",
+      "type": "base",
+      "bodies": [
+        {
+          "name": "LME12-UU",
+          "color": [
+            0.752941,
+            0.752941,
+            0.752941
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 15975,
+            "data": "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"
+          }
+        }
+      ],
+      "source": "LME12-UU.stp"
+    },
+    {
+      "uid": "F2",
+      "name": "mount:bore",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          16.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "LME12-UU"
+    }
+  ]
+}

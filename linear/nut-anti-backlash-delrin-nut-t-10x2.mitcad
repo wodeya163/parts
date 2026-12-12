@@ -1,0 +1,83 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Base1",
+      "type": "base",
+      "bodies": [
+        {
+          "name": "Motedis-Standard Anti-Backlash Delrin Nut TR10x2",
+          "color": [
+            0.752941,
+            0.752941,
+            0.752941
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 27786,
+            "data": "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"
+          }
+        }
+      ],
+      "source": "Motedis-Standard_Anti-Backlash_Delrin_Nut_TR10x2.stp"
+    },
+    {
+      "uid": "F2",
+      "name": "mount:bore",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "origin": [
+          9.25,
+          3.5,
+          6.5
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "uid": "F3",
+      "name": "mount:mount",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "origin": [
+          9.25,
+          -12.0,
+          6.5
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Motedis-Standard Anti-Backlash Delrin Nut TR10x2"
+    }
+  ]
+}

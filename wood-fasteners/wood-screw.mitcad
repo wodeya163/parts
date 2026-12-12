@@ -1,0 +1,492 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "D",
+      "expression": "5 mm",
+      "unit": "mm",
+      "value": 5.0,
+      "comment": ""
+    },
+    {
+      "name": "L",
+      "expression": "50 mm",
+      "unit": "mm",
+      "value": 50.0,
+      "comment": ""
+    },
+    {
+      "name": "DK",
+      "expression": "10 mm",
+      "unit": "mm",
+      "value": 10.0,
+      "comment": ""
+    },
+    {
+      "name": "K",
+      "expression": "3 mm",
+      "unit": "mm",
+      "value": 3.0,
+      "comment": ""
+    },
+    {
+      "name": "d1",
+      "expression": "0.08 * DK",
+      "unit": "mm",
+      "value": 0.8,
+      "comment": "Head rounding radius",
+      "owner": "F4"
+    },
+    {
+      "name": "d2",
+      "expression": "0.6 * L",
+      "unit": "mm",
+      "value": 30.0,
+      "comment": "Thread length",
+      "owner": "F5"
+    },
+    {
+      "name": "d3",
+      "expression": "0.58 * D",
+      "unit": "mm",
+      "value": 2.9,
+      "comment": "Thread chamfer_diameter",
+      "owner": "F5"
+    },
+    {
+      "name": "Diameter",
+      "expression": "'5.0'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    },
+    {
+      "name": "Length",
+      "expression": "'50'",
+      "unit": "Text",
+      "value": 0.0,
+      "comment": ""
+    }
+  ],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Shank",
+      "type": "cylinder",
+      "plane": "xy",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "D",
+      "height": "L",
+      "operation": "new_body"
+    },
+    {
+      "uid": "F2",
+      "name": "Head",
+      "type": "cylinder",
+      "plane": "xy",
+      "center": [
+        0.0,
+        0.0
+      ],
+      "diameter": "DK",
+      "height": "K",
+      "operation": "join"
+    },
+    {
+      "uid": "F3",
+      "name": "mount:axis",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mount": {
+        "name": "axis",
+        "kind": "shaft"
+      }
+    },
+    {
+      "uid": "F4",
+      "name": "Head rounding",
+      "type": "fillet",
+      "body": "F1.b0",
+      "edges": [
+        "E{F2:bottom|F2:side0}"
+      ],
+      "radius": "d1"
+    },
+    {
+      "uid": "F5",
+      "name": "Thread",
+      "type": "thread",
+      "faces": [
+        {
+          "body": "F1.b0",
+          "face": "F1:side0"
+        }
+      ],
+      "thread": {
+        "standard": "forming_screw",
+        "designation": "ST4.8"
+      },
+      "length": "d2",
+      "chamfer": "both",
+      "chamfer_diameter": "d3"
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "Body1",
+      "appearance": "zinc_plated"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "zinc_plated",
+      "name": "Steel - Zinc plated",
+      "base_color": [
+        0.74,
+        0.76,
+        0.79
+      ],
+      "metalness": 1.0,
+      "roughness": 0.27,
+      "specular": 1.0,
+      "transmission": 0.0,
+      "ior": 1.5,
+      "coat": 0.0,
+      "coat_roughness": 0.03,
+      "emission": 0.0,
+      "emission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "opacity": 1.0
+    }
+  ],
+  "configurations": {
+    "options": [
+      "Diameter",
+      "Length"
+    ],
+    "closed": true,
+    "parameters": [
+      "D",
+      "L",
+      "DK",
+      "K"
+    ],
+    "default": "5.0x50",
+    "rows": [
+      {
+        "name": "4.0x30",
+        "values": {
+          "D": "4 mm",
+          "DK": "8 mm",
+          "Diameter": "'4.0'",
+          "K": "2.4 mm",
+          "L": "30 mm",
+          "Length": "'30'"
+        }
+      },
+      {
+        "name": "4.0x35",
+        "values": {
+          "D": "4 mm",
+          "DK": "8 mm",
+          "Diameter": "'4.0'",
+          "K": "2.4 mm",
+          "L": "35 mm",
+          "Length": "'35'"
+        }
+      },
+      {
+        "name": "4.0x40",
+        "values": {
+          "D": "4 mm",
+          "DK": "8 mm",
+          "Diameter": "'4.0'",
+          "K": "2.4 mm",
+          "L": "40 mm",
+          "Length": "'40'"
+        }
+      },
+      {
+        "name": "4.0x45",
+        "values": {
+          "D": "4 mm",
+          "DK": "8 mm",
+          "Diameter": "'4.0'",
+          "K": "2.4 mm",
+          "L": "45 mm",
+          "Length": "'45'"
+        }
+      },
+      {
+        "name": "4.0x50",
+        "values": {
+          "D": "4 mm",
+          "DK": "8 mm",
+          "Diameter": "'4.0'",
+          "K": "2.4 mm",
+          "L": "50 mm",
+          "Length": "'50'"
+        }
+      },
+      {
+        "name": "4.0x60",
+        "values": {
+          "D": "4 mm",
+          "DK": "8 mm",
+          "Diameter": "'4.0'",
+          "K": "2.4 mm",
+          "L": "60 mm",
+          "Length": "'60'"
+        }
+      },
+      {
+        "name": "4.5x40",
+        "values": {
+          "D": "4.5 mm",
+          "DK": "9 mm",
+          "Diameter": "'4.5'",
+          "K": "2.7 mm",
+          "L": "40 mm",
+          "Length": "'40'"
+        }
+      },
+      {
+        "name": "4.5x45",
+        "values": {
+          "D": "4.5 mm",
+          "DK": "9 mm",
+          "Diameter": "'4.5'",
+          "K": "2.7 mm",
+          "L": "45 mm",
+          "Length": "'45'"
+        }
+      },
+      {
+        "name": "4.5x50",
+        "values": {
+          "D": "4.5 mm",
+          "DK": "9 mm",
+          "Diameter": "'4.5'",
+          "K": "2.7 mm",
+          "L": "50 mm",
+          "Length": "'50'"
+        }
+      },
+      {
+        "name": "4.5x60",
+        "values": {
+          "D": "4.5 mm",
+          "DK": "9 mm",
+          "Diameter": "'4.5'",
+          "K": "2.7 mm",
+          "L": "60 mm",
+          "Length": "'60'"
+        }
+      },
+      {
+        "name": "4.5x70",
+        "values": {
+          "D": "4.5 mm",
+          "DK": "9 mm",
+          "Diameter": "'4.5'",
+          "K": "2.7 mm",
+          "L": "70 mm",
+          "Length": "'70'"
+        }
+      },
+      {
+        "name": "5.0x40",
+        "values": {
+          "D": "5 mm",
+          "DK": "10 mm",
+          "Diameter": "'5.0'",
+          "K": "3 mm",
+          "L": "40 mm",
+          "Length": "'40'"
+        }
+      },
+      {
+        "name": "5.0x50",
+        "values": {
+          "D": "5 mm",
+          "DK": "10 mm",
+          "Diameter": "'5.0'",
+          "K": "3 mm",
+          "L": "50 mm",
+          "Length": "'50'"
+        }
+      },
+      {
+        "name": "5.0x60",
+        "values": {
+          "D": "5 mm",
+          "DK": "10 mm",
+          "Diameter": "'5.0'",
+          "K": "3 mm",
+          "L": "60 mm",
+          "Length": "'60'"
+        }
+      },
+      {
+        "name": "5.0x70",
+        "values": {
+          "D": "5 mm",
+          "DK": "10 mm",
+          "Diameter": "'5.0'",
+          "K": "3 mm",
+          "L": "70 mm",
+          "Length": "'70'"
+        }
+      },
+      {
+        "name": "5.0x80",
+        "values": {
+          "D": "5 mm",
+          "DK": "10 mm",
+          "Diameter": "'5.0'",
+          "K": "3 mm",
+          "L": "80 mm",
+          "Length": "'80'"
+        }
+      },
+      {
+        "name": "5.0x90",
+        "values": {
+          "D": "5 mm",
+          "DK": "10 mm",
+          "Diameter": "'5.0'",
+          "K": "3 mm",
+          "L": "90 mm",
+          "Length": "'90'"
+        }
+      },
+      {
+        "name": "5.0x100",
+        "values": {
+          "D": "5 mm",
+          "DK": "10 mm",
+          "Diameter": "'5.0'",
+          "K": "3 mm",
+          "L": "100 mm",
+          "Length": "'100'"
+        }
+      },
+      {
+        "name": "6.0x60",
+        "values": {
+          "D": "6 mm",
+          "DK": "12 mm",
+          "Diameter": "'6.0'",
+          "K": "3.6 mm",
+          "L": "60 mm",
+          "Length": "'60'"
+        }
+      },
+      {
+        "name": "6.0x70",
+        "values": {
+          "D": "6 mm",
+          "DK": "12 mm",
+          "Diameter": "'6.0'",
+          "K": "3.6 mm",
+          "L": "70 mm",
+          "Length": "'70'"
+        }
+      },
+      {
+        "name": "6.0x80",
+        "values": {
+          "D": "6 mm",
+          "DK": "12 mm",
+          "Diameter": "'6.0'",
+          "K": "3.6 mm",
+          "L": "80 mm",
+          "Length": "'80'"
+        }
+      },
+      {
+        "name": "6.0x90",
+        "values": {
+          "D": "6 mm",
+          "DK": "12 mm",
+          "Diameter": "'6.0'",
+          "K": "3.6 mm",
+          "L": "90 mm",
+          "Length": "'90'"
+        }
+      },
+      {
+        "name": "6.0x100",
+        "values": {
+          "D": "6 mm",
+          "DK": "12 mm",
+          "Diameter": "'6.0'",
+          "K": "3.6 mm",
+          "L": "100 mm",
+          "Length": "'100'"
+        }
+      },
+      {
+        "name": "6.0x120",
+        "values": {
+          "D": "6 mm",
+          "DK": "12 mm",
+          "Diameter": "'6.0'",
+          "K": "3.6 mm",
+          "L": "120 mm",
+          "Length": "'120'"
+        }
+      },
+      {
+        "name": "6.0x140",
+        "values": {
+          "D": "6 mm",
+          "DK": "12 mm",
+          "Diameter": "'6.0'",
+          "K": "3.6 mm",
+          "L": "140 mm",
+          "Length": "'140'"
+        }
+      },
+      {
+        "name": "6.0x160",
+        "values": {
+          "D": "6 mm",
+          "DK": "12 mm",
+          "Diameter": "'6.0'",
+          "K": "3.6 mm",
+          "L": "160 mm",
+          "Length": "'160'"
+        }
+      }
+    ]
+  }
+}

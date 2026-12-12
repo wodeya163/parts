@@ -1,0 +1,83 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "Base1",
+      "type": "base",
+      "bodies": [
+        {
+          "name": "GFM_121418_10_8",
+          "color": [
+            0.509804,
+            0.509804,
+            0.54902
+          ],
+          "brep": {
+            "format": "occt",
+            "compression": "zlib",
+            "size": 8770,
+            "data": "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"
+          }
+        }
+      ],
+      "source": "GFM_121418_10_8.stp"
+    },
+    {
+      "uid": "F2",
+      "name": "mount:bore",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          5.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "uid": "F3",
+      "name": "mount:flange",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "x_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "GFM_121418_10_8"
+    }
+  ]
+}
